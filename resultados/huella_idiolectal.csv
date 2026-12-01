@@ -1,0 +1,38 @@
+documento,tipo,frase,frecuencia
+P01_M75_LP_M0,trigramas,me contó que,3
+P01_M75_LP_M0,trigramas,de la familia,3
+P01_M75_LP_M0,trigramas,y siempre había,3
+P01_M75_LP_M0,trigramas,el patio y,2
+P01_M75_LP_M0,trigramas,mis hijos y,2
+P01_M75_LP_M0,trigramas,le dije que,2
+P01_M75_LP_M0,trigramas,si una familia,2
+P01_M75_LP_M0,trigramas,una familia tenía,2
+P01_M75_LP_M0,trigramas,familia tenía una,2
+P01_M75_LP_M0,trigramas,había una fiesta,2
+P01_M75_LP_M0,trigramas,un poco de,2
+P01_M75_LP_M0,trigramas,y que mi,2
+P01_M75_LP_M0,trigramas,hablamos de la,2
+P01_M75_LP_M0,trigramas,lo que más,2
+P01_M75_LP_M0,trigramas,que más me,2
+P01_M75_LP_M0,trigramas,se han ido,2
+P01_M75_LP_M0,tetragramas,si una familia tenía,2
+P01_M75_LP_M0,tetragramas,una familia tenía una,2
+P01_M75_LP_M0,tetragramas,lo que más me,2
+corpus_sintetico_adulto_mayor_M0,trigramas,le digo que,3
+corpus_sintetico_adulto_mayor_M0,trigramas,que no se,3
+corpus_sintetico_adulto_mayor_M0,trigramas,un poquito de,2
+corpus_sintetico_adulto_mayor_M0,trigramas,así es la,2
+corpus_sintetico_adulto_mayor_M0,trigramas,es la vida,2
+corpus_sintetico_adulto_mayor_M0,trigramas,yo le digo,2
+corpus_sintetico_adulto_mayor_M0,trigramas,y está bien,2
+corpus_sintetico_adulto_mayor_M0,trigramas,no voy a,2
+corpus_sintetico_adulto_mayor_M0,trigramas,a mi hermana,2
+corpus_sintetico_adulto_mayor_M0,trigramas,cumpleaños de mi,2
+corpus_sintetico_adulto_mayor_M0,trigramas,en mi familia,2
+corpus_sintetico_adulto_mayor_M0,trigramas,los cumpleaños de,2
+corpus_sintetico_adulto_mayor_M0,trigramas,en la casa,2
+corpus_sintetico_adulto_mayor_M0,trigramas,yo creo que,2
+corpus_sintetico_adulto_mayor_M0,trigramas,también me gustaba,2
+corpus_sintetico_adulto_mayor_M0,trigramas,decía que había,2
+corpus_sintetico_adulto_mayor_M0,tetragramas,así es la vida,2
+corpus_sintetico_adulto_mayor_M0,tetragramas,yo le digo que,2

@@ -1,0 +1,42 @@
+\chapter{Análisis de n-gramas}
+
+Los n-gramas permiten capturar patrones combinatorios y fórmulas fraseológicas recurrentes que escapan al conteo aislado de palabras \parencite{jurafsky2024slp}. Todos los n-gramas de este capítulo se extrajeron exclusivamente sobre turnos \texttt{HAB:} respetando de manera estricta los límites de oración (punto) y de turno.
+
+\section{Unigramas}
+Los unigramas confirman el papel estructural de las palabras funcionales (\textit{«de»}, \textit{«que»}, \textit{«y»}, \textit{«la»}, \textit{«a»}, \textit{«en»}, \textit{«el»}, \textit{«me»}, \textit{«no»}, \textit{«uno»}) en la cohesión sintáctica del hablante. Al contrastar la vista filtrada (sin funcionales, conservando \textit{«no»}), el núcleo temático-idiolectal se concentra en \textit{«familia»}, \textit{«casa»}, \textit{«vecinos»}, \textit{«hijos»}, \textit{«tiempo»}, \textit{«años»}, \textit{«radio»}, \textit{«gusta»} y \textit{«conversar»}. La correlación de rangos de Spearman sobre el perfil de los 100 principales unigramas entre T1 y T2 alcanza $\rho = \ValSpearmanUni$, reflejando una ordenación léxica altamente consistente.
+
+\section{Bigramas}
+El cuadro~\ref{tab:top_bigramas} presenta los 15 bigramas más frecuentes en el corpus consolidado. Además de combinaciones gramaticales esperables en español (\textit{«de la»}, \textit{«en la»}, \textit{«a la»}), sobresalen bigramas con carga enunciativa y valorativa propias del participante: \textit{«me gusta»}, \textit{«a veces»}, \textit{«la familia»}, \textit{«los vecinos»}, \textit{«claro pues»}, \textit{«eso sí»} y \textit{«para mí»}. La correlación de rangos de Spearman entre los perfiles de bigramas de T1 y T2 se sitúa en $\rho = \ValSpearmanBi$.
+
+\input{tablas/tabla_top_bigramas.tex}
+
+\section{Trigramas}
+El cuadro~\ref{tab:top_trigramas} exhibe los 15 trigramas más frecuentes (complementados en \path{resultados/top_tetragramas.csv} por tetragramas habituales). En este nivel emergen colocaciones completas que revelan fórmulas hechas del hablante: \textit{«gracias a dios»}, \textit{«de la familia»} y \textit{«en la casa»}. También destacan \textit{«en la paz»}, \textit{«yo creo que»}, \textit{«uno tiene que»}, \textit{«uno ya sabe»} y \textit{«todo el día»}.
+
+\input{tablas/tabla_top_trigramas.tex}
+
+\section{Expresiones características}
+Una secuencia frecuente no equivale automáticamente a un rasgo idiolectal si responde únicamente a combinaciones funcionales genéricas del idioma. Por ello se definieron como \textbf{expresiones características} las secuencias de longitud $n \ge 2$ presentes al menos dos veces en \textbf{ambas} colectas, descartando combinaciones compuestas exclusivamente por palabras funcionale y contrastando su densidad frente a \texttt{wordfreq}. Bajo este criterio se identificaron \ValNExprCaract{} expresiones características (cuadro~\ref{tab:expresiones_caracteristicas}).
+
+\input{tablas/tabla_expresiones_caracteristicas.tex}
+
+\section{Comparación T1--T2}
+La clasificación dinámica de los bigramas con frecuencia $\ge 2$ distingue \ValBiEstables{} bigramas estables compartidos en ambas entrevistas, \ValBiDesaparecen{} que desaparecen en T2 (ligados mayoritariamente a los recuerdos de fiestas y taller de T1) y \ValBiNuevos{} que emergen en T2 (vinculados a la temporada de lluvias, transporte, celular y cuaderno de memorias). La figura~\ref{fig:ngramas} ilustra la estabilidad de las expresiones características compartidas y la red de coocurrencia léxica que vertebra el discurso del participante.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figuras/fig_07_ngramas.pdf}
+  \caption{Análisis de n-gramas: frecuencias relativas de las principales expresiones características compartidas entre T1 y T2 (izquierda) y red de coocurrencia de bigramas nucleares (derecha). Fuente: Elaboración propia a partir de \protect\path{resultados/metricas.json}.}
+  \label{fig:ngramas}
+\end{figure}
+
+La figura~\ref{fig:sankey_ngramas} resume ese mismo flujo en forma de diagrama alluvial/Sankey: los anchos de banda son proporcionales a la frecuencia por mil n-gramas de cada estado (compartidos, aumentan, disminuyen, desaparecen y nuevos). Las bandas rectas cuantifican el núcleo fraseológico que se conserva intacto entre colectas, mientras que las bandas truncadas —que nacen o se extinguen a la altura de T2— concentran la rotación temática asociada a los guiones distintos de agosto y diciembre.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{figuras/fig_10_sankey_ngramas.pdf}
+  \caption{Diagrama alluvial/Sankey de la dinámica de bigramas T1 $\rightarrow$ T2 (frecuencia $\ge 2$): bandas rectas = núcleo fraseológico conservado; bandas truncadas = rotación temática (desapariciones en T2 y apariciones nuevas en T2). Fuente: Elaboración propia a partir de \protect\path{resultados/metricas.json}.}
+  \label{fig:sankey_ngramas}
+\end{figure}
+
+En conjunto, los n-gramas confirman que el participante conserva un núcleo fraseológico estable (\textit{«me gusta»}, \textit{«gracias a dios»}, \textit{«claro pues»}, \textit{«a veces»}, \textit{«uno tiene que»}, \textit{«la familia»}, \textit{«sin apuro»}) a pesar de la rotación de temas entre agosto y diciembre.

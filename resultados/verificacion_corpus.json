@@ -1,0 +1,66 @@
+{
+  "participante": "P01_M75_LP",
+  "colectas": {
+    "T1": {
+      "etiqueta": "M0",
+      "archivo_original": "corpus/P01_M75_LP_M0.txt",
+      "archivo_normalizado": "corpus_normalizado/P01_M75_LP_M0.txt",
+      "problemas_original": [],
+      "problemas_normalizado": [],
+      "cambios_anonimizacion": [
+        {
+          "linea": 1,
+          "hablante": "ENT",
+          "original": "don ramiro",
+          "reemplazo": "caballero"
+        },
+        {
+          "linea": 4,
+          "hablante": "HAB",
+          "original": "la señora julia",
+          "reemplazo": "la vecina"
+        },
+        {
+          "linea": 12,
+          "hablante": "HAB",
+          "original": "a don ernesto, un antiguo compañero",
+          "reemplazo": "a un antiguo compañero"
+        },
+        {
+          "linea": 32,
+          "hablante": "HAB",
+          "original": "un vecino, don julio,",
+          "reemplazo": "un vecino,"
+        },
+        {
+          "linea": 43,
+          "hablante": "ENT",
+          "original": "don ramiro",
+          "reemplazo": "caballero"
+        }
+      ],
+      "estadisticas": {
+        "turnos_ent": 22,
+        "turnos_hab": 22,
+        "tokens_hab_total": 2232,
+        "palabras_hab": 2231
+      }
+    },
+    "T2": {
+      "etiqueta": "M4",
+      "archivo_original": "corpus/P01_M75_LP_M4.txt",
+      "archivo_normalizado": "corpus_normalizado/P01_M75_LP_M4.txt",
+      "problemas_original": [],
+      "problemas_normalizado": [],
+      "cambios_anonimizacion": [],
+      "estadisticas": {
+        "turnos_ent": 22,
+        "turnos_hab": 22,
+        "tokens_hab_total": 2282,
+        "palabras_hab": 2273
+      }
+    }
+  },
+  "diferencia_extension_pct": 1.88,
+  "alerta_extension_gt_30pct": false
+}

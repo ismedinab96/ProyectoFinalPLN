@@ -1,0 +1,39 @@
+\chapter{Transcripciones anonimizadas (T1 y T2)}
+Se incluyen las transcripciones completas normalizadas y anonimizadas correspondientes a las colectas \texttt{M0 (T1)} y \texttt{M4 (T2)} del participante \texttt{\ValCodigoParticipante}. Todo nombre propio identificable fue sustituido mediante \texttt{scripts/normalizar\_corpus.py}.
+
+\section{Primera colecta — \texttt{P01\_M75\_LP\_M0.txt} (T1)}
+\lstinputlisting[caption={Transcripción normalizada y anonimizada de la colecta T1 (M0).}]{anexos/P01_M75_LP_M0.txt}
+
+\clearpage
+\section{Segunda colecta — \texttt{P01\_M75\_LP\_M4.txt} (T2)}
+\lstinputlisting[caption={Transcripción normalizada y anonimizada de la colecta T2 (M4).}]{anexos/P01_M75_LP_M4.txt}
+
+\chapter{Código fuente y configuración reproducible}
+El flujo íntegro de análisis se encuentra implementado y ejecutado de principio a fin en el cuaderno \texttt{notebook/idiolecto\_pln.ipynb} (29 celdas, semilla \texttt{SEED = \ValSeed}, rutas exclusivamente relativas). Como referencia de parámetros, lexicones pragmáticos, umbrales de n-gramas y límites de normalización, se incluye un extracto de \texttt{configuracion.yaml}.
+
+\lstinputlisting[firstline=1,lastline=115,caption={Extracto de \texttt{configuracion.yaml} con metadatos, rutas, reglas de transcripción y parámetros de n-gramas.}]{anexos/configuracion.yaml}
+
+\chapter{Tablas de frecuencias y matrices de evidencia}
+Todas las tablas completas de frecuencias de unigramas, bigramas, trigramas, tetragramas, TF--IDF/ITF, \textit{keyness}, concordancias KWIC y la matriz ampliada con intervalos bootstrap se exportan automáticamente desde el cuaderno dentro de la carpeta \path{resultados/}:
+\begin{itemize}\sloppy
+  \item \path{resultados/corpus_procesado_T1.csv} y \path{resultados/corpus_procesado_T2.csv} (tokens, lemas, POS, \texttt{Morph}, dependencias).
+  \item \path{resultados/top20_palabras_con_funcionales.csv} y \\ \path{resultados/top20_palabras_sin_funcionales.csv}.
+  \item \path{resultados/tfidf_itf_unigramas_con_funcionales.csv} y \\ \path{resultados/tfidf_itf_unigramas_sin_funcionales.csv}.
+  \item \path{resultados/keyness_vs_espanol_general.csv} y \path{resultados/keyness_T1_vs_T2.csv}.
+  \item \path{resultados/top_unigramas.csv}, \path{resultados/top_bigramas.csv}, \\ \path{resultados/top_trigramas.csv} y \path{resultados/top_tetragramas.csv}.
+  \item \path{resultados/expresiones_caracteristicas.csv} y \\ \path{resultados/comparativa_bigramas_T1_T2.csv}.
+  \item \path{resultados/pragmatica_kwic.csv} (concordancias textuales en contexto).
+  \item \path{resultados/matriz_caracteristicas.csv} y \path{resultados/matriz_caracteristicas.xlsx}.
+  \item \path{resultados/metricas.json} (fuente única de verdad consumida por el informe y el dashboard).
+\end{itemize}
+
+\chapter{Resultados de los modelos de PLN}
+En el flujo de procesamiento intervinieron tres familias de modelos preentrenados en español/multilingüe sin reentrenamiento desde cero:
+\begin{enumerate}
+  \item \textbf{spaCy \path{es_core_news_md} (v3.8.0):} análisis morfosintáctico, dependencias y vectores léxicos de 300 dimensiones utilizados en las dimensiones M, S y Se (clústeres K-means con $k = \ValKOptimo$, \textit{silhouette} = \ValSilhouette{}).
+  \item \textbf{BETO (\path{dccuchile/bert-base-spanish-wwm-cased}):} embeddings contextuales por turno \texttt{HAB:} (\textit{mean pooling}, ventana $\le 512$ tokens), alcanzando similitud coseno longitudinal de \ValCosBETO{} frente a línea base \textit{split-half} de \ValCosSplitBETO{}.
+  \item \textbf{BERT multilingüe (\path{bert-base-multilingual-cased}):} verificación transversal de representaciones contextuales, con similitud longitudinal de \ValCosMBERT{} frente a línea base \textit{split-half} de \ValCosSplitMBERT{}.
+\end{enumerate}
+
+\chapter{Evidencias de procesamiento y visualizaciones}
+Además de las diez figuras de alta resolución (300 dpi, PNG y PDF) generadas automáticamente por \path{notebook/idiolecto_pln.ipynb} e integradas en los capítulos~III a~VI —incluido el diagrama alluvial/Sankey de la dinámica de bigramas—, el proyecto produce visualizaciones interactivas autónomas en Bokeh (\path{dashboard/bokeh/dispersion_ngramas.html}) y el tablero de defensa tipo presentación (\path{dashboard/index.html}) con gráficos Plotly, red de bigramas y Sankey en D3, constelación 3D en Three.js y reproductor sincronizado de fragmento de entrevista, operable íntegramente sin conexión a internet.

@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil Idiolectal PLN — P01_M75_LP (UMSA)</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="topbar" role="banner">
+    <div class="topbar-brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span>P01_M75_LP</span>
+      <span>· Perfil Idiolectal mediante PLN · UMSA</span>
+    </div>
+    <div class="topbar-controls">
+      <span id="timerBadge" class="timer-badge" aria-live="polite">14:00</span>
+      <button id="btnOverview" class="tool-btn" type="button" title="Vista general (O)">Vista (O)</button>
+      <button id="btnNotes" class="tool-btn" type="button" title="Notas del presentador (N)">Notas (N)</button>
+      <button id="btnTimer" class="tool-btn" type="button" title="Temporizador de defensa (T)">Reloj (T)</button>
+      <button id="btnTheme" class="tool-btn" type="button" title="Alternar modo claro/oscuro (M)">Tema (M)</button>
+      <button id="btnFullscreen" class="tool-btn" type="button" title="Pantalla completa (F)">Pantalla (F)</button>
+    </div>
+  </header>
+
+  <main id="deck" class="deck" role="main" aria-live="polite">
+    <!-- SLIDE 1: PORTADA + CONSTELACIÓN 3D -->
+    <section class="slide slide-cover active" data-title="Portada: Continuidad estructural de P01_M75_LP"
+      data-note="Presenta el proyecto individual de PLN (UMSA). Destaca que analizamos al participante anonimizado P01_M75_LP en dos entrevistas (M0/T1 y M4/T2) y que la constelación 3D refleja sus embeddings reales.">
+      <div id="cover3d" class="cover-canvas-wrap" aria-label="Constelación idiolectal 3D interactiva"></div>
+      <div class="cover-overlay" id="coverHero">
+        <div class="cover-meta">UMSA · Informática · Procesamiento del Lenguaje Natural · Diciembre 2026</div>
+        <h1 class="cover-title" id="coverTitle">El idiolecto de P01_M75_LP conserva su núcleo estructural entre T1 y T2</h1>
+        <p class="cover-sub">Perfil lingüístico multidimensional (seis dimensiones, n-gramas y Transformers) construido exclusivamente sobre turnos HAB con control de eco temático.</p>
+        <div class="cover-pills" id="coverPills"></div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: PREGUNTA CENTRAL Y OBJETIVO -->
+    <section class="slide" data-title="Pregunta central y alcance metodológico"
+      data-note="Lee la pregunta central literal y subraya las reglas de integridad: solo turnos HAB, sin inferencias psicológicas y con una sola fuente de verdad (metricas.json).">
+      <div class="slide-header">
+        <h2 class="slide-title">Una pregunta central guía seis dimensiones y dos momentos de observación</h2>
+        <span class="slide-tag">Objetivo</span>
+      </div>
+      <div class="layout-split">
+        <div class="visual-panel accent-glow" style="justify-content:center; padding:28px;">
+          <p style="font-family:var(--font-display); font-size:clamp(1.25rem,2.1vw,1.8rem); line-height:1.35; margin:0 0 18px;">
+            «¿Cómo se caracteriza el idiolecto de la persona entrevistada, qué patrones lingüísticos permiten distinguirlo y cuáles se mantienen o varían entre las dos colectas?»
+          </p>
+          <div class="legend-inline">
+            <span><span class="swatch t1"></span>T1 (M0 · Agosto 2026)</span>
+            <span><span class="swatch t2"></span>T2 (M4 · Diciembre 2026)</span>
+            <span><span class="swatch neon"></span>Semilla fija SEED = 42</span>
+          </div>
+        </div>
+        <div class="side-panel">
+          <div class="kpi-row">
+            <div class="kpi-box"><div class="kpi-val">6</div><div class="kpi-lbl">Dimensiones evaluadas</div></div>
+            <div class="kpi-box t2"><div class="kpi-val">20</div><div class="kpi-lbl">Indicadores en matriz</div></div>
+          </div>
+          <ul class="clean-list">
+            <li>Solo se analizan intervenciones <strong>HAB</strong>; <strong>ENT</strong> controla el eco temático.</li>
+            <li>Se conservan las palabras funcionales por defecto para preservar la sintaxis.</li>
+            <li>Conclusiones acotadas a estas dos entrevistas, sin inferencias psicológicas.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: CORPUS Y MÉTODO -->
+    <section class="slide" data-title="Corpus balanceado y flujo reproducible de 6 fases"
+      data-note="Muestra que T1 y T2 tienen una extensión muy similar (< 2 % de diferencia), lo cual reduce sesgos de longitud, aunque igualmente se usan tasas por mil tokens y longitud igualada.">
+      <div class="slide-header">
+        <h2 class="slide-title" id="titleSlide3">Dos colectas comparables alimentan un flujo reproducible de seis fases</h2>
+        <span class="slide-tag">Corpus y método</span>
+      </div>
+      <div class="layout-stack">
+        <div class="kpi-row" style="grid-template-columns: repeat(4, 1fr);" id="corpusKpis"></div>
+        <div class="pipeline-strip">
+          <div class="pipe-node"><h4>Corpus</h4><p>Carga UTF-8, validación de reglas y separación estricta ENT / HAB.</p></div>
+          <div class="pipe-node"><h4>Preproceso</h4><p>spaCy es_core_news_md: lemas, POS, Morph, dependencias y doble vista.</p></div>
+          <div class="pipe-node"><h4>Dimensiones</h4><p>L, M, S, Se (eco ENT), P (KWIC) y E sin puntuación editorial.</p></div>
+          <div class="pipe-node"><h4>N-gramas</h4><p>Uni, bi, tri y tetragramas acotados por oración y turno.</p></div>
+          <div class="pipe-node"><h4>Perfil I_p(t)</h4><p>Matriz de 20 rasgos, normalización fija y 500 réplicas bootstrap.</p></div>
+          <div class="pipe-node"><h4>Longitudinal</h4><p>Similitud coseno, línea base split-half, BETO y mBERT.</p></div>
+        </div>
+        <div class="visual-panel" style="min-height:185px;">
+          <div id="chartCorpus" class="chart-box" style="min-height:165px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: PREPARACIÓN Y NORMALIZACIÓN -->
+    <section class="slide" data-title="Cero errores de protocolo y anonimización verificada"
+      data-note="Explica que las transcripciones pasaron validación automatizada con cero incidencias y que los nombres propios detectados en M0 fueron sustituidos sistemáticamente en corpus_normalizado/.">
+      <div class="slide-header">
+        <h2 class="slide-title">Validación con cero incidencias y anonimización verificada en ambas tomas</h2>
+        <span class="slide-tag">Preparación</span>
+      </div>
+      <div class="layout-split-even">
+        <div class="visual-panel">
+          <h3 style="margin:4px 0 12px; font-family:var(--font-display); color:var(--accent-t2);">Reglas verificadas automáticamente</h3>
+          <ul class="clean-list">
+            <li>Prefijos obligatorios <code>ENT:</code> / <code>HAB:</code> en cada línea (0 errores).</li>
+            <li>Minúsculas uniformes, cantidades escritas con letras y solo comas o puntos.</li>
+            <li>Muletillas estandarizadas (<code>eh, este, em, ah</code>) y etiquetas autorizadas.</li>
+            <li>Sustitución documentada de 5 menciones a nombres propios en M0.</li>
+            <li>Doble vista del corpus: con funcionales (defecto) y filtrada (conservando <em>no</em>).</li>
+          </ul>
+        </div>
+        <div class="visual-panel">
+          <h3 style="margin:4px 0 12px; font-family:var(--font-display); color:var(--accent-t1);">Robustez ante decisiones de preprocesamiento</h3>
+          <div id="chartSensibilidad" class="chart-box" style="min-height:240px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: ESCUCHA EL IDIOLECTO -->
+    <section class="slide" data-title="Escucha el idiolecto: turno HAB sincronizado"
+      data-note="Usa Espacio para iniciar o pausar la reproducción sincronizada del turno HAB #3 de T1. Haz clic en los chips de expresiones características para ubicar cada rasgo en la transcripción.">
+      <div class="slide-header">
+        <h2 class="slide-title">Escucha el idiolecto: fórmulas paceñas y ritmo pausado en un turno HAB</h2>
+        <span class="slide-tag">Audio y texto · Espacio</span>
+      </div>
+      <div class="audio-studio">
+        <div class="wave-card">
+          <div id="waveContainer" class="wave-box">
+            <div id="waveFallback" class="wave-bars" aria-label="Línea de tiempo del fragmento"></div>
+          </div>
+          <div class="audio-controls">
+            <div class="audio-btn-group">
+              <button id="btnPlayAudio" class="btn-primary" type="button">Reproducir</button>
+              <button id="btnBack5" class="btn-subtle" type="button">-5 s</button>
+              <button id="btnFwd5" class="btn-subtle" type="button">+5 s</button>
+              <button id="btnSpeed" class="btn-subtle" type="button">1.0×</button>
+              <button id="btnLoop" class="btn-subtle" type="button">Bucle: Off</button>
+              <label class="btn-subtle" style="cursor:pointer;">
+                Cargar audio local
+                <input id="inputLocalAudio" type="file" accept="audio/*" hidden />
+              </label>
+            </div>
+            <span id="audioClock" style="font-family:var(--font-mono); color:var(--accent-neon); font-size:0.85rem;">00:00 / 00:32</span>
+          </div>
+          <p id="audioStatus" class="notice-inline" style="margin:10px 0 0;"></p>
+        </div>
+        <div class="layout-split">
+          <div id="transcriptSync" class="transcript-box" aria-label="Transcripción sincronizada"></div>
+          <div class="side-panel">
+            <div>
+              <h4 style="margin:0 0 8px; font-family:var(--font-display); color:var(--accent-t2);">Expresiones características en este turno</h4>
+              <div id="audioChips" class="chip-list"></div>
+            </div>
+            <div class="quote-kwic">
+              Fragmento verificado sin nombres propios ni datos identificables. Uso académico exclusivamente local.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: DIMENSIÓN LÉXICA -->
+    <section class="slide" data-title="Dimensión Léxica: diversidad estable y sello paceño"
+      data-note="Señala que MATTR-100 y Guiraud casi no cambian entre T1 y T2. Alterna el filtro para comparar palabras con funcionales, sin funcionales y términos distintivos G² frente al español general.">
+      <div class="slide-header">
+        <h2 class="slide-title" id="titleSlide6">Riqueza léxica estable y vocabulario paceño distintivo frente al español general</h2>
+        <span class="slide-tag">Dimensión L</span>
+      </div>
+      <div class="layout-split">
+        <div class="visual-panel">
+          <div class="filter-row" style="margin-bottom:8px;">
+            <button class="btn-subtle active" data-lex-mode="sin" type="button">Contenido (sin funcionales)</button>
+            <button class="btn-subtle" data-lex-mode="con" type="button">Completo (con funcionales)</button>
+            <button class="btn-subtle" data-lex-mode="keyness" type="button">Distintivos G² (wordfreq)</button>
+          </div>
+          <div id="chartLexica" class="chart-box"></div>
+        </div>
+        <div class="side-panel">
+          <div class="kpi-row" id="lexKpis"></div>
+          <p class="thesis-copy">Vocablos cotidianos como <em>matecito</em>, <em>caseritas</em>, <em>chompa</em> y <em>cuecas</em> reaparecen en ambas colectas con alto valor <em>keyness</em> respecto al español general.</p>
+          <div class="quote-kwic">«escoger la fruta y conversar con las <strong>caseritas</strong>» (T1) · «preparo mi <strong>matecito</strong> de manzanilla» (T2)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 7: DIMENSIÓN MORFOLÓGICA -->
+    <section class="slide" data-title="Dimensión Morfológica: categorías constantes y giro temporal"
+      data-note="Las proporciones de sustantivos y verbos permanecen estables, pero T2 usa más presente por abordar rutinas actuales; destaca el impersonal 'uno' como rasgo recurrente.">
+      <div class="slide-header">
+        <h2 class="slide-title" id="titleSlide7">Categorías POS estables, impersonal «uno» recurrente y giro del pasado al presente</h2>
+        <span class="slide-tag">Dimensión M</span>
+      </div>
+      <div class="layout-split">
+        <div class="visual-panel">
+          <div class="filter-row" style="margin-bottom:8px;">
+            <button class="btn-subtle active" data-morf-mode="pos" type="button">Categorías POS (%)</button>
+            <button class="btn-subtle" data-morf-mode="tiempos" type="button">Tiempos verbales (%)</button>
+          </div>
+          <div id="chartMorfologica" class="chart-box"></div>
+        </div>
+        <div class="side-panel">
+          <div class="kpi-row" id="morfKpis"></div>
+          <p class="thesis-copy">El paso de recuerdos laborales (T1) a rutinas vigentes (T2) invierte la razón pasado/presente, mientras la perspectiva generalizadora con <em>uno</em> se mantiene firme.</p>
+          <div class="quote-kwic">«en la paz <strong>uno</strong> ya sabe que puede amanecer despejado» (T1) · «<strong>uno</strong> tiene que cuidarse nomás» (T2)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 8: DIMENSIÓN SINTÁCTICA -->
+    <section class="slide" data-title="Dimensión Sintáctica: predominio de oraciones compuestas"
+      data-note="Subraya que más de dos tercios de las oraciones son compuestas en ambas tomas y que las secuencias DET+NOUN, VERB+ADP y PRON+VERB casi no varían.">
+      <div class="slide-header">
+        <h2 class="slide-title" id="titleSlide8">Sintaxis compuesta estable con secuencias POS casi invariables entre tomas</h2>
+        <span class="slide-tag">Dimensión S</span>
+      </div>
+      <div class="layout-split">
+        <div class="visual-panel">
+          <div id="chartSintactica" class="chart-box"></div>
+        </div>
+        <div class="side-panel">
+          <div class="kpi-row" id="sintKpis"></div>
+          <p class="thesis-copy">El hablante enlaza causas y condiciones dentro de oraciones regulares (~15 palabras). Criterio de compuesta documentado; puntuación sujeta a límite editorial.</p>
+          <div class="quote-kwic">«si una familia tenía una pena, los vecinos iban a acompañar» (T1) · «cuando uno ha pasado tantos años escuchando motores...» (T2)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 9: DIMENSIÓN SEMÁNTICA + CONSTELACIÓN 3D -->
+    <section class="slide" data-title="Dimensión Semántica: constelación 3D y control de eco ENT"
+      data-note="Este es el segundo ancla visual 3D. Arrastra la nube de embeddings de lemas (vectores 300d). Los nodos con aro brillante son términos con eco de preguntas ENT (tema inducido).">
+      <div class="slide-header">
+        <h2 class="slide-title" id="titleSlide9">El control de eco ENT separa temas inducidos de preferencias espontáneas</h2>
+        <span class="slide-tag">Dimensión Se · 3D</span>
+      </div>
+      <div class="layout-split">
+        <div class="visual-panel accent-glow">
+          <div class="filter-row" style="margin-bottom:8px; justify-content:space-between;">
+            <div class="legend-inline">
+              <span><span class="swatch t1"></span>Predominio T1</span>
+              <span><span class="swatch t2"></span>Predominio T2</span>
+              <span><span class="swatch neon"></span>Eco ENT (inducido)</span>
+            </div>
+            <button id="btnToggleSem2D" class="btn-subtle" type="button">Cambiar a 2D Plotly</button>
+          </div>
+          <div id="sem3dBox" class="chart-box" style="position:relative;"></div>
+          <div id="sem2dBox" class="chart-box" style="display:none;"></div>
+        </div>
+        <div class="side-panel">
+          <div class="kpi-row" id="semKpis"></div>
+          <div id="semCamposList" class="table-wrap" style="max-height:220px;"></div>
+          <p class="thesis-copy">Se usan vectores preentrenados spaCy 300d (volumen insuficiente para Word2Vec desde cero).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 10: DIMENSIÓN PRAGMÁTICA -->
+    <section class="slide" data-title="Dimensión Pragmática: marcadores constantes y cortesía paceña"
+      data-note="Haz clic en una categoría para filtrar concordancias KWIC reales. Nota el repunte de expresiones explícitas de opinión en T2.">
+      <div class="slide-header">
+        <h2 class="slide-title">Marcadores argumentativos constantes y atenuación cortés en ambas entrevistas</h2>
+        <span class="slide-tag">Dimensión P · KWIC</span>
+      </div>
+      <div class="layout-split">
+        <div class="visual-panel">
+          <div id="chartPragmatica" class="chart-box"></div>
+        </div>
+        <div class="side-panel">
+          <div class="filter-row" id="kwicFilters"></div>
+          <div class="table-wrap" style="max-height:270px;">
+            <table class="data-table">
+              <thead><tr><th>Toma</th><th>Expresión</th><th>Concordancia KWIC</th></tr></thead>
+              <tbody id="kwicBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 11: DIMENSIÓN ESTILÍSTICA -->
+    <section class="slide" data-title="Dimensión Estilística: turnos constantes y mayor oralidad en T2"
+      data-note="Recuerda explicitar al jurado que la puntuación editorial no se usa como evidencia estilística. La longitud media de turno y palabra es casi idéntica; varían muletillas y pausas.">
+      <div class="slide-header">
+        <h2 class="slide-title" id="titleSlide11">Ritmo léxico y extensión de turno constantes; mayor oralidad explícita en T2</h2>
+        <span class="slide-tag">Dimensión E</span>
+      </div>
+      <div class="layout-split">
+        <div class="visual-panel">
+          <div id="chartEstilistica" class="chart-box"></div>
+        </div>
+        <div class="side-panel">
+          <div class="kpi-row" id="estKpis"></div>
+          <p class="thesis-copy">La puntuación editorial queda excluida del cálculo estilístico. En T2 emergen muletillas (<em>eh, este</em>), <code>(pausa)</code> y autorreparaciones sin perder fluidez de turno.</p>
+          <div class="quote-kwic">«me recuerda cuando <strong>trabaj-</strong> trabajaba en el taller» · «<strong>camin-</strong> camino más lento, <strong>claro pues</strong>» (T2)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 12: N-GRAMAS Y DINÁMICA T1->T2 -->
+    <section class="slide" data-title="N-gramas: fórmulas compartidas, red D3, Sankey y Bokeh"
+      data-note="Alterna entre la red D3 de coocurrencia de bigramas característicos, las barras de expresiones compartidas, el Sankey del flujo T1->T2 de bigramas (compartidos, aumentan, disminuyen, desaparecen y nuevos), el top de trigramas y el gráfico Bokeh autónomo exportado desde Python.">
+      <div class="slide-header">
+        <h2 class="slide-title" id="titleSlide12">Un núcleo de expresiones características persiste entre T1 y T2</h2>
+        <span class="slide-tag">N-gramas · D3 &amp; Bokeh</span>
+      </div>
+      <div class="layout-split">
+        <div class="visual-panel">
+          <div class="filter-row" style="margin-bottom:8px;">
+            <button class="btn-subtle active" data-ng-mode="red" type="button">Red de bigramas (D3)</button>
+            <button class="btn-subtle" data-ng-mode="expr" type="button">Expresiones compartidas</button>
+            <button class="btn-subtle" data-ng-mode="sankey" type="button">Flujo T1→T2 (Sankey)</button>
+            <button class="btn-subtle" data-ng-mode="trig" type="button">Top trigramas</button>
+            <button class="btn-subtle" data-ng-mode="bokeh" type="button">Dispersión T1–T2 (Bokeh)</button>
+          </div>
+          <div id="d3Network" class="chart-box"></div>
+          <div id="chartNgramas" class="chart-box" style="display:none;"></div>
+          <div id="sankeyNgramas" class="chart-box" style="display:none;"></div>
+          <div id="chartTrigramas" class="chart-box" style="display:none;"></div>
+          <iframe id="bokehIframe" class="bokeh-frame" src="bokeh/dispersion_ngramas.html" title="Dispersión interactiva de bigramas en Bokeh" style="display:none;"></iframe>
+        </div>
+        <div class="side-panel">
+          <div class="kpi-row" id="ngKpis"></div>
+          <p class="thesis-copy">Ningún n-grama cruza puntos ni límites de turno. Fórmulas como <em>me gusta</em>, <em>gracias a dios</em>, <em>claro pues</em> y <em>a veces</em> permanecen activas en ambas tomas.</p>
+          <div class="quote-kwic" id="ngListaResumen"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 13: PERFIL I_p(t) RADAR + MATRIZ FILTRABLE -->
+    <section class="slide" data-title="Perfil I_p(t): radar de seis dimensiones y matriz filtrable"
+      data-note="Explica que el radar usa normalización Min-Max sobre límites teóricos fijos para evitar el colapso 0/1 entre dos momentos. Usa los botones para filtrar la matriz por dimensión o estado.">
+      <div class="slide-header">
+        <h2 class="slide-title">El vector I_p(t) dibuja una geometría coherente en las seis dimensiones</h2>
+        <span class="slide-tag">Perfil I_p(t)</span>
+      </div>
+      <div class="layout-split-even">
+        <div class="visual-panel">
+          <div id="chartRadar" class="chart-box"></div>
+        </div>
+        <div class="side-panel" style="justify-content:flex-start;">
+          <div class="filter-row" id="matrizFilters">
+            <button class="btn-subtle active" data-mat-filter="ALL" type="button">Todas (20)</button>
+            <button class="btn-subtle" data-mat-filter="Estable" type="button">Estables</button>
+            <button class="btn-subtle" data-mat-filter="Variable" type="button">Variables</button>
+          </div>
+          <div class="table-wrap" style="max-height:360px;">
+            <table class="data-table">
+              <thead><tr><th>Dim.</th><th>Indicador</th><th>T1</th><th>T2</th><th>Δ%</th><th>Estado</th></tr></thead>
+              <tbody id="matrizBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 14: ESTABILIDAD Y VARIACIÓN -->
+    <section class="slide" data-title="Estabilidad y variación bajo intervalos bootstrap 95 %"
+      data-note="Destaca el criterio explícito: un indicador es estable si |Δ%| <= 15 % o si el 0 cae dentro del intervalo bootstrap 95 % de la diferencia.">
+      <div class="slide-header">
+        <h2 class="slide-title" id="titleSlide14">La mayoría de los rasgos lingüísticos permanece estable bajo criterio bootstrap</h2>
+        <span class="slide-tag">Estabilidad</span>
+      </div>
+      <div class="layout-split">
+        <div class="visual-panel">
+          <div id="chartEstabilidad" class="chart-box"></div>
+        </div>
+        <div class="side-panel">
+          <div class="kpi-row" id="stabKpis"></div>
+          <div>
+            <h4 style="margin:0 0 6px; font-family:var(--font-display); color:var(--accent-t1);">Permanece estable</h4>
+            <p class="thesis-copy" style="font-size:0.86rem;">Diversidad léxica (MATTR/Guiraud), proporciones POS, sintaxis compuesta, marcadores, atenuación y extensión de turno.</p>
+          </div>
+          <div>
+            <h4 style="margin:0 0 6px; font-family:var(--font-display); color:var(--accent-t2);">Varía por contexto</h4>
+            <p class="thesis-copy" style="font-size:0.86rem;">Razón pasado/presente, fórmulas explícitas de opinión y densidad de marcas orales (muletillas/pausas).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 15: TRANSFORMERS (BETO Y mBERT) -->
+    <section class="slide" data-title="Transformers: BETO y mBERT confirman la continuidad longitudinal"
+      data-note="Muestra que tanto rasgos tradicionales como BETO y mBERT alcanzan similitudes coseno muy cercanas a la línea base split-half. Aclara que complementan, no sustituyen, las 6 dimensiones.">
+      <div class="slide-header">
+        <h2 class="slide-title" id="titleSlide15">BETO y mBERT corroboran una similitud T1–T2 próxima a la línea base split-half</h2>
+        <span class="slide-tag">Transformers</span>
+      </div>
+      <div class="layout-split-even">
+        <div class="visual-panel">
+          <div id="chartTransformersBar" class="chart-box"></div>
+        </div>
+        <div class="visual-panel">
+          <div id="chartTransformersPca" class="chart-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 16: LIMITACIONES Y CONCLUSIONES -->
+    <section class="slide" data-title="Respuesta directa a la pregunta central y limitaciones honestas"
+      data-note="Cierra la defensa con la respuesta directa en menos de 60 palabras y reconoce abiertamente las 7 limitaciones metodológicas ante el jurado.">
+      <div class="slide-header">
+        <h2 class="slide-title">Conclusión: continuidad estructural del hablante con variación acotada al contexto</h2>
+        <span class="slide-tag">Cierre</span>
+      </div>
+      <div class="layout-split-even">
+        <div class="visual-panel accent-glow" style="justify-content:center; padding:24px;">
+          <h3 style="margin:0 0 12px; font-family:var(--font-display); color:var(--accent-neon);">Respuesta a la pregunta central</h3>
+          <p id="respuestaCentralTexto" style="font-size:1.05rem; line-height:1.58; margin:0;"></p>
+        </div>
+        <div class="visual-panel" style="padding:20px;">
+          <h3 style="margin:0 0 10px; font-family:var(--font-display); color:var(--accent-t1);">Limitaciones metodológicas</h3>
+          <ul class="clean-list">
+            <li>Un único participante y dos momentos: sin extrapolación de tendencias largas.</li>
+            <li>Distintividad léxica calculada frente al español general (<code>wordfreq</code>), sin corpus local de control.</li>
+            <li>Temas distintos entre entrevistas mitigados, no anulados, por el control de eco <code>ENT</code>.</li>
+            <li>TTR dependiente de longitud (subordinado a MATTR/Guiraud) y puntuación editorial excluida del estilo.</li>
+            <li>Cero inferencias psicológicas, cognitivas ni sobre envejecimiento.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 17: ANEXO DE RESPALDO PARA PREGUNTAS DEL JURADO -->
+    <section class="slide" data-title="Anexo de respaldo: fórmulas, normalización y reproducibilidad"
+      data-note="Slide de respaldo opcional para responder preguntas técnicas del jurado sobre fórmulas TF/IDF/ITF, normalización y versiones exactas del software.">
+      <div class="slide-header">
+        <h2 class="slide-title">Anexo técnico: fórmulas, normalización y decisiones reproducibles</h2>
+        <span class="slide-tag">Respaldo</span>
+      </div>
+      <div class="layout-split-even">
+        <div class="layout-stack">
+          <div class="formula-card">
+            <strong>Fórmulas TF / IDF / ITF:</strong><br/>
+            TF(t, d) = f(t, d) / tokens(d)<br/>
+            IDF(t) = ln((1 + N) / (1 + df(t))) + 1  (N = 2)<br/>
+            ITF(t) = ln(T / f_total(t))<br/>
+            TF-IDF = TF × IDF · Keyness = Log-Likelihood G²
+          </div>
+          <div class="formula-card">
+            <strong>Normalización y estabilidad:</strong><br/>
+            x_norm = clip((x - L_min) / (L_max - L_min), 0, 1)<br/>
+            Bootstrap: 500 réplicas por bloques de 2 turnos HAB (SEED = 42)<br/>
+            Estable si: 0 ∈ IC95%(T2 − T1) o |Δ%| ≤ 15 %
+          </div>
+        </div>
+        <div class="visual-panel">
+          <h3 style="margin:4px 0 10px; font-family:var(--font-display); color:var(--accent-t2);">Entorno y trazabilidad</h3>
+          <div id="anexoVersiones" class="table-wrap" style="max-height:280px;"></div>
+          <p class="notice-inline" style="margin-top:10px;">Fuente única de verdad: <code>resultados/metricas.json</code> → <code>dashboard/data/data.js</code> e <code>informe/tablas/valores_metricas.tex</code>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside id="notesDrawer" class="notes-drawer" role="region" aria-label="Notas del presentador">
+    <h4>Notas del presentador</h4>
+    <p id="notesText"></p>
+  </aside>
+
+  <div id="overviewModal" class="overview-modal" role="dialog" aria-label="Vista general de diapositivas">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <h3 style="margin:0; font-family:var(--font-display); color:var(--accent-neon);">Mapa de presentación (17 diapositivas)</h3>
+      <button id="btnCloseOverview" class="btn-subtle" type="button">Cerrar (Esc)</button>
+    </div>
+    <div id="overviewGrid" class="overview-grid"></div>
+  </div>
+
+  <footer class="bottombar" role="contentinfo">
+    <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
+    <div class="nav-controls">
+      <button id="btnPrev" class="tool-btn" type="button" aria-label="Diapositiva anterior">Anterior</button>
+      <span id="slideCounter" class="slide-counter">1 / 17</span>
+      <button id="btnNext" class="tool-btn" type="button" aria-label="Siguiente diapositiva">Siguiente</button>
+    </div>
+    <div class="shortcuts-hint">
+      <kbd>←</kbd><kbd>→</kbd> navegar · <kbd>O</kbd> vista · <kbd>N</kbd> notas · <kbd>T</kbd> reloj · <kbd>M</kbd> tema · <kbd>F</kbd> pantalla · <kbd>Espacio</kbd> audio
+    </div>
+  </footer>
+
+  <!-- Librerías vendorizadas locales (100 % offline, compatibles con file://) -->
+  <script src="vendor/plotly-2.35.2.min.js"></script>
+  <script src="vendor/three-0.128.0.min.js"></script>
+  <script src="vendor/d3-7.9.0.min.js"></script>
+  <script src="vendor/wavesurfer-7.8.11.min.js"></script>
+  <script src="vendor/gsap-3.12.5.min.js"></script>
+  <!-- Datos consolidados desde resultados/metricas.json -->
+  <script src="data/data.js"></script>
+  <!-- Lógica interactiva del dashboard -->
+  <script src="assets/app.js"></script>
+</body>
+</html>

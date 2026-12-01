@@ -1,0 +1,22 @@
+\babel@toc {spanish}{}\relax 
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Dimensión léxica (L): Top 12 palabras de contenido por mil tokens en T1 vs. T2 y términos distintivos según $G^2$ frente al español general (\texttt {wordfreq}). Fuente: Elaboración propia a partir de \texttt {resultados/metricas.json}.}}{7}{figure.caption.10}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Dimensión morfológica (M): distribución porcentual de categorías POS y tiempos verbales en T1 (M0) y T2 (M4). Fuente: Elaboración propia a partir de \texttt {resultados/metricas.json}.}}{9}{figure.caption.12}%
+\contentsline {figure}{\numberline {3.3}{\ignorespaces Dimensión sintáctica (S): secuencias morfosintácticas frecuentes (por mil tokens) y proporción de oraciones simples vs. compuestas. Fuente: Elaboración propia a partir de \texttt {resultados/metricas.json}.}}{10}{figure.caption.14}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces Dimensión semántica (Se): proyección PCA 2D de los lemas de contenido (vectores 300d) distinguiendo predominio por colecta y marca de eco léxico \texttt {[ENT]}. Fuente: Elaboración propia a partir de \texttt {resultados/metricas.json}.}}{11}{figure.caption.16}%
+\contentsline {figure}{\numberline {3.5}{\ignorespaces Dimensión pragmática (P): frecuencias relativas por mil tokens HAB de las seis categorías discursivas en T1 (M0) y T2 (M4). Fuente: Elaboración propia a partir de \texttt {resultados/metricas.json}.}}{12}{figure.caption.18}%
+\contentsline {figure}{\numberline {3.6}{\ignorespaces Dimensión estilística (E): extensión media de intervención HAB ($\pm $ DE) y fenómenos de oralidad por mil tokens. Fuente: Elaboración propia a partir de \texttt {resultados/metricas.json}.}}{13}{figure.caption.20}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Análisis de n-gramas: frecuencias relativas de las principales expresiones características compartidas entre T1 y T2 (izquierda) y red de coocurrencia de bigramas nucleares (derecha). Fuente: Elaboración propia a partir de \path {resultados/metricas.json}.}}{16}{figure.caption.24}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Diagrama alluvial/Sankey de la dinámica de bigramas T1 $\rightarrow $ T2 (frecuencia $\ge 2$): bandas rectas = núcleo fraseológico conservado; bandas truncadas = rotación temática (desapariciones en T2 y apariciones nuevas en T2). Fuente: Elaboración propia a partir de \path {resultados/metricas.json}.}}{17}{figure.caption.25}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {5.1}{\ignorespaces Perfil idiolectal $I_p(t)$ en las seis dimensiones (izquierda) y distribución de variaciones relativas T1$\rightarrow $T2 con clasificación de estabilidad (derecha). Fuente: Elaboración propia a partir de \texttt {resultados/metricas.json}.}}{19}{figure.caption.27}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {6.1}{\ignorespaces Comparación longitudinal con Transformers: similitud coseno T1--T2 frente a la línea base \textit {split-half} (izquierda) y proyección PCA de turnos HAB codificados con BETO (derecha). Fuente: Elaboración propia a partir de \path {resultados/metricas.json}.}}{21}{figure.caption.29}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }

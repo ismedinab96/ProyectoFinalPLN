@@ -1,0 +1,26 @@
+\babel@toc {spanish}{}\relax 
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {2.1}{\ignorespaces Estadísticas descriptivas del corpus oral normalizado (solo intervenciones HAB).}}{3}{table.caption.6}%
+\contentsline {table}{\numberline {2.2}{\ignorespaces Herramientas, modelos y versiones fijadas en el entorno reproducible.}}{5}{table.caption.7}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {3.1}{\ignorespaces Indicadores de riqueza léxica en T1 (M0) y T2 (M4), con análisis de sensibilidad a longitud igualada y sin palabras funcionales.}}{6}{table.caption.8}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces Top 15 términos distintivos del participante P01\_M75\_LP frente al español general (wordfreq, log-likelihood $G^2$ y log-ratio).}}{7}{table.caption.9}%
+\contentsline {table}{\numberline {3.3}{\ignorespaces Distribución porcentual de categorías gramaticales (POS) en T1 (M0) y T2 (M4).}}{8}{table.caption.11}%
+\contentsline {table}{\numberline {3.4}{\ignorespaces Indicadores de complejidad y estructura sintáctica en T1 (M0) y T2 (M4).}}{9}{table.caption.13}%
+\contentsline {table}{\numberline {3.5}{\ignorespaces Campos temáticos detectados mediante K-means sobre vectores de spaCy y control de eco léxico con turnos ENT.}}{10}{table.caption.15}%
+\contentsline {table}{\numberline {3.6}{\ignorespaces Frecuencia absoluta y relativa (por mil tokens HAB) de categorías pragmáticas en T1 (M0) y T2 (M4).}}{11}{table.caption.17}%
+\contentsline {table}{\numberline {3.7}{\ignorespaces Indicadores estilísticos y de oralidad en T1 (M0) y T2 (M4), excluyendo signos de puntuación editorial.}}{13}{table.caption.19}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {4.1}{\ignorespaces Top 15 bigramas más frecuentes en T1 (M0) y T2 (M4) (sin cruzar puntos ni turnos).}}{15}{table.caption.21}%
+\contentsline {table}{\numberline {4.2}{\ignorespaces Top 15 trigramas más frecuentes en T1 (M0) y T2 (M4).}}{15}{table.caption.22}%
+\contentsline {table}{\numberline {4.3}{\ignorespaces Expresiones características ($n \ge 2$, frecuencia $\ge 2$ en ambas colectas) del participante P01\_M75\_LP.}}{16}{table.caption.23}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {5.1}{\ignorespaces Matriz de características idiolectales (20 indicadores en 6 dimensiones) entre T1 (M0) y T2 (M4) con clasificación de estabilidad.}}{18}{table.caption.26}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {6.1}{\ignorespaces Similitud coseno longitudinal T1–T2 frente a la línea base split-half en rasgos tradicionales, BETO y mBERT.}}{21}{table.caption.28}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }

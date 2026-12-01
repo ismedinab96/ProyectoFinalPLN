@@ -1,0 +1,43 @@
+\chapter{Construcción del perfil idiolectal}
+
+\section{Matriz de características}
+Para integrar las seis dimensiones bajo una única representación cuantitativa comparable se construyó una matriz de \ValTotalInd{} indicadores (entre tres y cuatro por dimensión), calculados sobre los turnos \texttt{HAB:} de T1 y T2 con exactamente el mismo preprocesamiento. El cuadro~\ref{tab:matriz_caracteristicas} presenta los valores originales, la variación absoluta ($\Delta$), la variación relativa ($\Delta\%$) y la clasificación de estabilidad derivada del procedimiento bootstrap.
+
+\input{tablas/tabla_matriz_caracteristicas.tex}
+
+\section{Representación de las seis dimensiones}
+\textbf{Procedimiento de normalización documentado.} Con únicamente dos momentos de observación (\texttt{T1} y \texttt{T2}), aplicar una normalización Min--Max directa entre ambos valores colapsaría todos los indicadores a los extremos exactos $0$ y $1$, eliminando información sobre magnitud y cercanía. Para evitar ese artefacto se implementaron dos escalamientos complementarios documentados en \texttt{configuracion.yaml}:
+\begin{enumerate}
+  \item \textbf{Min--Max sobre límites teóricos/de referencia fijos:} cada indicador $x$ se escala en $[0,1]$ mediante $x_{\text{norm}} = \mathrm{clip}\big((x - L_{\min}) / (L_{\max} - L_{\min}),\, 0,\, 1\big)$, donde $[L_{\min}, L_{\max}]$ define un rango de referencia lingüístico invariable para ambas colectas.
+  \item \textbf{Estandarización $z$-score e intervalos bootstrap:} cada entrevista se divide en bloques homogéneos de dos turnos \texttt{HAB:} (11 segmentos por colecta) y se ejecutan 500 réplicas bootstrap (\texttt{SEED = \ValSeed}) para estimar el intervalo de confianza al 95\% de la diferencia $\text{T2}-\text{T1}$ y los puntajes $z$ respecto a la distribución agrupada.
+\end{enumerate}
+
+Promediando los indicadores normalizados por dimensión se obtiene el vector del perfil idiolectal $I_p(t) = [L, M, S, Se, P, E]$:
+\begin{align*}
+  I_p(\text{T1}) &= [\ValIpLOne,\; \ValIpMOne,\; \ValIpSOne,\; \ValIpSeOne,\; \ValIpPOne,\; \ValIpEOne] \\
+  I_p(\text{T2}) &= [\ValIpLTwo,\; \ValIpMTwo,\; \ValIpSTwo,\; \ValIpSeTwo,\; \ValIpPTwo,\; \ValIpETwo]
+\end{align*}
+
+No se impone un índice global escalar único debido a que las seis dimensiones representan planos lingüísticos heterogéneos cuya interpretación resulta más transparente mediante el perfil vectorial y el gráfico radar de la figura~\ref{fig:perfil_radar}.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figuras/fig_08_perfil_radar_estabilidad.pdf}
+  \caption{Perfil idiolectal $I_p(t)$ en las seis dimensiones (izquierda) y distribución de variaciones relativas T1$\rightarrow$T2 con clasificación de estabilidad (derecha). Fuente: Elaboración propia a partir de \texttt{resultados/metricas.json}.}
+  \label{fig:perfil_radar}
+\end{figure}
+
+\section{Descripción integrada del perfil}
+A continuación se sintetiza el perfil integrado respondiendo explícitamente a las seis preguntas guía de caracterización (Actividad 5.3):
+
+\begin{enumerate}
+  \item \textbf{Vocabulario y riqueza léxica:} el participante exhibe diversidad léxica sostenida (\textit{MATTR-100} = \ValMattrTOne{} en T1 y \ValMattrTTwo{} en T2; Guiraud = \ValGuiraudTOne{} y \ValGuiraudTTwo{}), con un núcleo léxico paceño y familiar estable (\textit{«familia»}, \textit{«vecinos»}, \textit{«matecito»}, \textit{«caseritas»}, \textit{«radio»}, \textit{«chompa»}).
+  \item \textbf{Rasgos morfológicos dominantes:} mantiene proporciones muy constantes de sustantivos (\ValPosNounTOne{}\%--\ValPosNounTTwo{}\%) y verbos (\ValPosVerbTOne{}\%--\ValPosVerbTTwo{}\%), emplea con alta regularidad el impersonal \textit{«uno»} (\ValPronUnoTOne{} y \ValPronUnoTTwo{} por mil tokens) y adapta el tiempo verbal (pasado vs. presente) al eje narrativo de la conversación.
+  \item \textbf{Arquitectura sintáctica:} privilegia oraciones compuestas (\ValCompPctTOne{}\% y \ValCompPctTTwo{}\%) de extensión regular (\ValLongOrTOne{}--\ValLongOrTTwo{} palabras), apoyadas en subordinación causal/condicional y patrones \texttt{DET+NOUN} y \texttt{VERB+ADP}.
+  \item \textbf{Organización semántica frente a la entrevista:} separa con claridad el vocabulario inducido por las preguntas (\texttt{ENT:}) de sus campos espontáneos recurrentes (\ValNoIndTOne{}\% y \ValNoIndTTwo{}\% de menciones en campos no inducidos), orientados a convivencia familiar, solidaridad vecinal y tranquilidad cotidiana.
+  \item \textbf{Perfil pragmático:} combina marcadores argumentativos constantes (\ValMarcDiscTOne{}--\ValMarcDiscTTwo{} por mil) con mitigación cortés paceña (\textit{«nomás»}, \textit{«no crea»}, \textit{«gracias a dios»}, \textit{«claro pues»}) y fórmulas explícitas de posicionamiento (\textit{«yo creo que»}, \textit{«me parece»}, \textit{«para mí»}).
+  \item \textbf{Estilo de habla y ritmo:} produce turnos amplios y equilibrados (\ValLongTurnoTOne{}--\ValLongTurnoTTwo{} palabras/turno) con longitud media de palabra estable (\ValLongPalTOne{}--\ValLongPalTTwo{} caracteres), incorporando en T2 marcas explícitas de planificación oral (\textit{«eh»}, \texttt{(pausa)}, falsos comienzos) sin pérdida de cohesión sintáctica.
+\end{enumerate}
+
+\section{Características distintivas}
+Con base en la convergencia entre \textit{keyness} ($G^2$), expresiones características ($n \ge 2$) y estabilidad entre colectas, las marcas más distintivas de \texttt{\ValCodigoParticipante} en este corpus son: (i) el recurso sistemático al pronombre generalizador \textit{«uno»} como puente entre experiencia propia y norma compartida; (ii) el uso recurrente de fórmulas paceñas de asentimiento y atenuación (\textit{«claro pues»}, \textit{«nomás»}, \textit{«no crea»}, \textit{«gracias a dios»}, \textit{«sin apuro»}); (iii) la construcción reiterada de preferencia afectiva con \textit{«me gusta»} / \textit{«me gustaba»}; y (iv) un vocabulario doméstico y cultural consistente (\textit{«matecito»}, \textit{«caseritas»}, \textit{«cuecas»}, \textit{«huayños»}, \textit{«radio»}, \textit{«plantas»}).

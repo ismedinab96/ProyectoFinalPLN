@@ -1,0 +1,137 @@
+\documentclass[11pt,a4paper]{report}
+
+% Codificación e idioma
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla,es-ucroman]{babel}
+\usepackage{csquotes}
+
+% Geometría y tipografía
+\usepackage[top=2.5cm,bottom=2.5cm,left=2.8cm,right=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+\usepackage{lmodern}
+\usepackage{microtype}
+\emergencystretch=1.5em
+
+% Colores coherentes con el dashboard (acento ladrillo #B8431F, legible en B/N)
+\usepackage[dvipsnames,table]{xcolor}
+\definecolor{ladrillo}{HTML}{B8431F}
+\definecolor{ladrillooscuro}{HTML}{7A2A14}
+\definecolor{grafito}{HTML}{221A17}
+\definecolor{arena}{HTML}{F7F2EE}
+
+% Encabezados y títulos
+\usepackage{titlesec}
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\color{ladrillo}}
+  {\large\mdseries\scshape\chaptertitlename\ \thechapter}{6pt}{\LARGE}
+\titlespacing*{\chapter}{0pt}{-15pt}{18pt}
+\titleformat{\section}{\normalfont\large\bfseries\color{ladrillooscuro}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries\color{grafito}}{\thesubsection}{0.7em}{}
+
+\usepackage{fancyhdr}
+\setlength{\headheight}{22pt}
+\addtolength{\topmargin}{-10pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{grafito}\textsc{Perfil idiolectal mediante PLN — Participante \ValCodigoParticipante}}
+\fancyhead[R]{\small\color{ladrillo}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{ladrillo}\leaders\hrule height \headrulewidth\hfill}}
+
+% Tablas, figuras, matemáticas y código
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{siunitx}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{amsmath}
+\usepackage{listings}
+\usepackage{hyperref}
+\usepackage{rotating} % Permite rotar la tabla 90 grados (entorno sidewaystable)
+\usepackage{tabularx} % Permite ajustar columnas automáticamente al ancho total
+\usepackage{booktabs}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=ladrillooscuro,
+  citecolor=ladrillo,
+  urlcolor=ladrillo,
+  pdftitle={Construcción del perfil idiolectal de un entrevistado mediante técnicas de PLN},
+  pdfauthor={Iver Samuel Medina Balboa \& Andres Maximiliano Espinoza Romero},
+}
+
+\captionsetup{
+  font=small,
+  labelfont={bf,color=ladrillooscuro},
+  justification=raggedright,
+  singlelinecheck=false
+}
+
+\lstset{
+  basicstyle=\ttfamily\footnotesize,
+  backgroundcolor=\color{arena},
+  frame=leftline,
+  rulecolor=\color{ladrillo},
+  breaklines=true,
+  breakatwhitespace=true,
+  columns=flexible,
+  inputencoding=utf8,
+  extendedchars=true,
+  literate={á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1
+           {Á}{{\'A}}1 {É}{{\'E}}1 {Í}{{\'I}}1 {Ó}{{\'O}}1 {Ú}{{\'U}}1
+           {ñ}{{\~n}}1 {Ñ}{{\~N}}1 {ü}{{\"u}}1 {¿}{{?`}}1 {¡}{{!`}}1
+}
+
+% Bibliografía APA 7 con biblatex + biber
+\usepackage[style=apa,backend=biber,sortcites=true,sorting=nyt]{biblatex}
+\DeclareLanguageMapping{spanish}{spanish-apa}
+\addbibresource{bib/referencias.bib}
+
+% Numeración romana para capítulos (I, II, ..., VI) y arábiga para secciones (1.1, 1.2...)
+\renewcommand{\thechapter}{\Roman{chapter}}
+\renewcommand{\thesection}{\arabic{chapter}.\arabic{section}}
+\renewcommand{\thesubsection}{\arabic{chapter}.\arabic{section}.\arabic{subsection}}
+\renewcommand{\thetable}{\arabic{chapter}.\arabic{table}}
+\renewcommand{\thefigure}{\arabic{chapter}.\arabic{figure}}
+
+% Macros numéricas generadas automáticamente desde resultados/metricas.json
+\input{tablas/valores_metricas.tex}
+
+\begin{document}
+
+% ---------------------- CARÁTULA ----------------------
+\begin{titlepage} \centering \vspace*{0.8cm} {\Large\bfseries\color{ladrillo} UNIVERSIDAD MAYOR DE SAN ANDRÉS\par} \vspace{0.25cm} {\large\bfseries\color{ladrillo}FACULTAD DE CIENCIAS PURAS Y NATURALES\par} {\large\bfseries\color{ladrillo}CARRERA DE INFORMATICA\par} \vspace{0.5cm} \rule{\textwidth}{1.2pt}\par \vspace{0.3cm} \includegraphics[scale=0.8]{images.jpg} \\ {\Huge\bfseries\color{grafito} Construcción del perfil idiolectal de un entrevistado mediante técnicas de PLN\par} \vspace{2.2cm} \begin{flushleft} \hspace*{2.2cm} \begin{tabular}{@{}ll@{}} \textbf{Estudiantes:} & Medina Balboa Iver Samuel\\ & Espinoza Romero Andres Maximiliano\\ \textbf{Docente:} & M.Sc. Rosa Flores\\ \textbf{Materia:} & Procesamiento del Lenguaje Natural\\ \textbf{Participante:} & \texttt{\ValCodigoParticipante} (registro anonimizado)\\ \end{tabular} \end{flushleft} \vfill \rule{\textwidth}{0.6pt}\par \vspace{0.3cm} {\large La Paz -- Bolivia\par} {\large 02 de diciembre de 2026\par} \end{titlepage}
+
+\pagenumbering{roman}
+\input{capitulos/00_resumen.tex}
+
+\tableofcontents
+\clearpage
+\listoffigures
+\clearpage
+\listoftables
+\clearpage
+
+\pagenumbering{arabic}
+\input{capitulos/01_introduccion.tex}
+\input{capitulos/02_preparacion_corpus.tex}
+\input{capitulos/03_dimensiones.tex}
+\input{capitulos/04_ngramas.tex}
+\input{capitulos/05_perfil_idiolectal.tex}
+\input{capitulos/06_comparativo_conclusiones.tex}
+
+\clearpage
+\printbibliography[heading=bibintoc,title={Referencias}]
+
+\clearpage
+\appendix
+\renewcommand{\thechapter}{\Alph{chapter}}
+\renewcommand{\thesection}{\Alph{chapter}.\arabic{section}}
+\input{capitulos/07_anexos.tex}
+
+\end{document}

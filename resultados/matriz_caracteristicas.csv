@@ -1,0 +1,21 @@
+Dimensión,Clave,Indicador,T1,T2,Delta,Delta_pct,T1_norm,T2_norm,Z_T1,Z_T2,IC95_lo,IC95_hi,Estado,Fuente
+L,mattr_100,MATTR (ventana 100),0.768,0.778,0.011,1.4,0.765,0.796,-0.1,0.1,-0.013,0.023,Estable,HAB normalizado
+L,guiraud,Índice de Guiraud,17.339,18.248,0.909,5.2,0.709,0.766,-0.25,0.25,-0.214,0.74,Estable,HAB normalizado
+L,herdan_c,Índice de Herdan C,0.87,0.876,0.006,0.7,0.68,0.703,-0.3,0.3,-0.002,0.01,Estable,HAB normalizado
+M,pct_verbos,Verbos totales (%),23.98,18.962,-5.019,-20.9,0.777,0.498,0.74,-0.74,-6.792,-3.182,Variable,HAB normalizado
+M,pct_sustantivos,Sustantivos (%),18.019,20.81,2.791,15.5,0.334,0.489,-0.56,0.56,1.217,4.343,Variable,HAB normalizado
+M,ratio_pasado_presente,Razón pasado / presente,1.182,0.366,-0.817,-69.1,0.427,0.072,0.37,-0.37,-7.219,-0.59,Variable,HAB normalizado
+M,pronombres_1p_x1000,Pronombres 1.ª persona (x1000),32.721,28.157,-4.564,-13.9,0.222,0.164,0.21,-0.21,-16.396,5.586,Estable,HAB normalizado
+S,long_media_oracion,Longitud media de oración (pal.),12.258,16.837,4.579,37.4,0.348,0.602,-0.79,0.79,3.389,6.306,Variable,HAB normalizado
+S,pct_oraciones_compuestas,Oraciones compuestas (%),83.516,92.593,9.076,10.9,0.977,1.0,-0.58,0.58,4.024,14.879,Estable,HAB normalizado
+S,subordinacion_x1000,Subordinación sintáctica (x1000),147.916,132.864,-15.052,-10.2,1.0,1.0,0.21,-0.21,-32.788,9.471,Estable,HAB normalizado
+Se,cohesion_semantica_interna,Cohesión semántica interna,0.446,0.407,-0.04,-8.9,0.084,0.012,0.64,-0.64,-0.058,-0.022,Estable,HAB normalizado
+Se,pct_campos_no_inducidos,Contenido no inducido por ENT (%),36.22,39.25,3.03,8.4,0.362,0.393,-0.28,-0.21,2.273,3.788,Estable,HAB normalizado
+Se,diversidad_semantica_entropia,Entropía de campos temáticos (bits),2.212,2.327,0.116,5.2,0.856,0.914,0.71,0.83,0.087,0.145,Estable,HAB normalizado
+P,marcadores_disc_x1000,Marcadores discursivos (x1000),17.033,21.117,4.085,24.0,0.0,0.011,-0.22,0.22,-3.571,8.163,Estable,HAB normalizado
+P,expresiones_opinion_x1000,Expresiones de opinión (x1000),0.448,8.799,8.351,1863.0,0.0,0.325,-0.77,0.77,5.743,11.468,Variable,HAB normalizado
+P,atenuacion_cortesia_x1000,Atenuación y cortesía (x1000),8.965,16.278,7.313,81.6,0.211,0.433,-0.44,0.44,1.608,15.231,Variable,HAB normalizado
+E,long_media_palabra,Longitud media de palabra (car.),4.554,4.365,-0.189,-4.2,0.377,0.283,0.48,-0.48,-0.35,-0.062,Estable,HAB normalizado
+E,long_media_turno_hab,Longitud media de turno HAB (pal.),101.41,103.32,1.91,1.9,0.512,0.528,-0.07,0.07,-10.751,13.323,Estable,HAB normalizado
+E,muletillas_pausas_x1000,"Muletillas, pausas y falsos com. (x1000)",0.45,7.92,7.47,1660.0,0.018,0.317,-0.65,0.65,4.116,10.512,Variable,HAB normalizado
+E,impersonal_uno_x1000,Uso del impersonal 'uno' (x1000),7.62,8.799,1.179,15.5,0.348,0.41,-0.13,0.13,-3.606,6.016,Estable,HAB normalizado

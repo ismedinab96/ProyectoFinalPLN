@@ -1,0 +1,35 @@
+\chapter{Introducción}
+
+\section{Presentación del trabajo}
+El estudio computacional del idiolecto —entendido como la configuración particular de hábitos léxicos, morfosintácticos, semánticos, pragmáticos y estilísticos de un hablante individual \parencite{coulthard2004idiolect}— constituye una aplicación directa del Procesamiento del Lenguaje Natural (PLN) sobre corpus orales transcritos. A diferencia de los enfoques basados únicamente en conteos superficiales de palabras, un perfil idiolectal riguroso exige separar las preferencias recurrentes del hablante de los desplazamientos temáticos propios de cada conversación, conservar las palabras funcionales que sostienen la arquitectura gramatical y someter cada afirmación a indicadores reproducibles respaldados por ejemplos textuales en contexto.
+
+Este proyecto presenta el desarrollo metodológico y los resultados del trabajo correspondiente a la asignatura \textit{Procesamiento del Lenguaje Natural}. Todo el análisis parte de los lineamientos establecidos para la toma de datos del participante con 4 meses de diferencia, y han sido desarrollados en un cuaderno reproducible.
+
+\section{Objetivo del análisis}
+El trabajo busca responder con evidencia cuantitativa y cualitativa a la pregunta central:
+
+\begin{quote}
+  \textit{¿Cómo se caracteriza el idiolecto de la persona entrevistada, qué patrones lingüísticos permiten distinguirlo y cuáles de esas características se mantienen o varían entre las dos colectas de entrevistas?}
+\end{quote}
+\subsection{Objetivos Especificos}
+Para dar respuesta a esta interrogante se plantean cuatro objetivos operativos:\\
+\begin{itemize}
+	\item Preparar, validar y preprocesar con reglas idénticas las transcripciones anonimizadas de las colectas \texttt{M0} (\texttt{T1}) y \texttt{M4} (\texttt{T2}) analizando exclusivamente las intervenciones del hablante (\texttt{HAB:}); 
+	\item Caracterizar las seis dimensiones lingüísticas del idiolecto junto con un análisis detallado de n-gramas y expresiones características;
+	\item  Construir la matriz de características y el vector multidimensional $I_p(t) = [L, M, S, Se, P, E]$ mediante procedimientos de normalización no degenerados y validación bootstrap; 
+	\item Contrastar la estabilidad longitudinal entre \texttt{T1} y \texttt{T2} tanto con rasgos lingüísticos interpretables como con representaciones contextuales derivadas de modelos Transformer preentrenados \parencite{devlin2019bert,canete2020beto}.
+\end{itemize} 
+\section{Descripción general del participante}
+En estricto cumplimiento de las normas de confidencialidad académica, la persona entrevistada se identifica únicamente mediante el código anonimizado \texttt{\ValCodigoParticipante}. Se trata de un varón adulto mayor de aproximadamente 75 años, residente en la ciudad de La Paz (Bolivia) y jubilado tras una extensa trayectoria laboral como mecánico industrial y de mantenimiento. En las versiones normalizadas del corpus se sustituyeron las escasas menciones (nombres verdaderos) de vecinos o conocidos por referencias genéricas (\textit{«la vecina»}, \textit{«un compañero»}, \textit{«un vecino»}), garantizando que ningún fragmento textual incluido en el informe, el cuaderno o el tablero permita su identificación directa.
+
+Conforme al encuadre metodológico del trabajo, los resultados se limitan estrictamente a las propiedades lingüísticas observables en las dos transcripciones y no formulan inferencias psicológicas, de personalidad, de estado cognitivo ni sobre procesos de envejecimiento.
+
+\section{Descripción de las dos colectas}
+El corpus longitudinal comprende dos entrevistas semiestructuradas realizadas con un intervalo aproximado de cuatro meses, manteniendo la equivalencia sistemática \texttt{M0 = T1} y \texttt{M4 = T2} en todos los productos del proyecto:
+
+\begin{itemize}
+  \item \textbf{Primera colecta (\texttt{M0 / T1}, agosto de 2026):} entrevista de aproximadamente 18 minutos compuesta por \ValTurnosHabTOne{} turnos de intervención del participante (\ValPalTOne{} palabras léxicas \texttt{HAB:} distribuidas en \ValOracionesTOne{} oraciones). Los ejes conversacionales propuestos por el entrevistador abarcaron la rutina semanal reciente, el oficio desempeñado en la juventud, las reuniones familiares tradicionales (comidas y música) y consejos dirigidos a los jóvenes.
+  \item \textbf{Segunda colecta (\texttt{M4 / T2}, diciembre de 2026):} entrevista de aproximadamente 19 minutos con \ValTurnosHabTTwo{} turnos \texttt{HAB:} (\ValPalTTwo{} palabras léxicas en \ValOracionesTTwo{} oraciones). Las preguntas orientadoras se centraron en la rutina durante esta temporada anormal del Super niño, controles médicos y hábitos de escucha de radio, transformaciones del barrio y el transporte urbano, acercamiento al teléfono celular y videollamadas, elaboración de un cuaderno de memorias y balance de los últimos cuatro meses.
+\end{itemize}
+
+La diferencia de extensión entre ambas colectas es de apenas \ValDifExtPct{}\%, muy por debajo del umbral de alerta del 30\%. Aun así, todas las comparaciones emplean frecuencias relativas por mil tokens e incorporan controles a longitud igualada.

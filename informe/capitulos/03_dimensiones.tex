@@ -1,0 +1,101 @@
+\chapter{Análisis de las dimensiones del idiolecto}
+
+En este capítulo se caracterizan las seis dimensiones obligatorias del idiolecto del participante \texttt{\ValCodigoParticipante}, siguiendo en cada apartado la secuencia \textit{técnica aplicada $\rightarrow$ indicadores $\rightarrow$ tablas/figuras $\rightarrow$ interpretación con ejemplos textuales}. Todos los cálculos corresponden exclusivamente a turnos \texttt{HAB:}.
+
+\section{Dimensión léxica (L)}
+\textbf{Técnicas aplicadas.} Se construyeron representaciones \textit{Bag of Words} con frecuencias absolutas y relativas por mil tokens sobre la versión con palabras funcionales (por defecto) y la versión filtrada. La diversidad léxica se cuantificó mediante TTR, MATTR con ventana móvil de 100 tokens \parencite{covington2010mattr}, índice de Guiraud \parencite{guiraud1954caracteres} e índice de Herdan~$C$ \parencite{herdan1960type}, junto con controles de sensibilidad a longitud igualada. Asimismo, se calcularon TF, IDF, ITF y TF--IDF siguiendo exactamente las fórmulas del proyecto ($\mathrm{TF}=f/\mathrm{tokens}(d)$, $\mathrm{IDF}=\ln((1+N)/(1+\mathrm{df}))+1$, $\mathrm{ITF}=\ln(T/f)$), advirtiendo que con $N=2$ documentos el componente IDF posee poder discriminativo limitado. Para evaluar distintividad léxica se aplicó \textit{keyness} mediante log-likelihood $G^2$ \parencite{dunning1993surprise} y log-ratio frente a la distribución del español general en \texttt{wordfreq} \parencite{speer2022wordfreq}.
+
+\textbf{Indicadores y resultados.} El cuadro~\ref{tab:riqueza_lexica} reporta la consistencia de la riqueza léxica entre colectas: el TTR se sitúa en \ValTtrTOne{} (T1) y \ValTtrTTwo{} (T2), el MATTR-100 en \ValMattrTOne{} y \ValMattrTTwo{} (manteniéndose en \ValMattrEqTOne{} y \ValMattrEqTTwo{} al igualar la longitud), el índice de Guiraud en \ValGuiraudTOne{} y \ValGuiraudTTwo{} y Herdan~$C$ en \ValHerdanTOne{} y \ValHerdanTTwo{}. El solapamiento de vocabulario alcanza \ValTiposCompartidos{} tipos compartidos (índice de Jaccard = \ValJaccardLex{}, conservación del \ValConservLexPct{}\% del vocabulario de T1 en T2). El cuadro~\ref{tab:keyness_ref} y la figura~\ref{fig:lexica} muestran los términos más distintivos respecto al español general.
+
+\input{tablas/tabla_riqueza_lexica.tex}
+\input{tablas/tabla_keyness_referencia.tex}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figuras/fig_01_lexica.pdf}
+  \caption{Dimensión léxica (L): Top 12 palabras de contenido por mil tokens en T1 vs. T2 y términos distintivos según $G^2$ frente al español general (\texttt{wordfreq}). Fuente: Elaboración propia a partir de \texttt{resultados/metricas.json}.}
+  \label{fig:lexica}
+\end{figure}
+
+\textbf{Interpretación con ejemplos.} Los datos sugieren un repertorio léxico estable con fuerte anclaje regional paceño y doméstico. Destacan vocablos culturales y cotidianos que reaparecen en ambas colectas: \textit{«hice calentar agua para mi matecito»} (T1, turno 1) y \textit{«preparo mi matecito de manzanilla o de coca»} (T2, turno 1); \textit{«escoger la fruta y conversar con las caseritas»} (T1, turno 17) y \textit{«conversar un ratito con las caseritas»} (T2, turno 6); así como \textit{«me puse mi chompa»}, \textit{«cuecas»}, \textit{«huayños»} y el cuantificador \textit{«hartas cosas»}. Dado que no se dispone de un corpus de control de otros adultos mayores de La Paz, la distintividad obtenida debe interpretarse exclusivamente respecto al español general.
+
+\section{Dimensión morfológica (M)}
+\textbf{Técnicas aplicadas.} Sobre el corpus lematizado y etiquetado con \texttt{es\_core\_news\_md} se cuantificaron las proporciones de categorías gramaticales (\texttt{POS}), la distribución de tiempos verbales (presente, pasado, futuro simple y detección explícita de la perífrasis \textit{ir a + infinitivo}), modos verbales, distribución pronominal por persona/número y el uso del pronombre impersonal \textit{«uno»}, además de la riqueza flexiva por lema (\texttt{Morph}).
+
+\textbf{Indicadores y resultados.} El cuadro~\ref{tab:morf_pos} y la figura~\ref{fig:morfologica} evidencian una estructura morfológica casi invariable en sus grandes categorías: los sustantivos representan \ValPosNounTOne{}\% (T1) y \ValPosNounTTwo{}\% (T2), y los verbos totales (principales y auxiliares) \ValPosVerbTOne{}\% (T1) y \ValPosVerbTTwo{}\% (T2). En contraste, el anclaje temporal presenta un desplazamiento interpretable: en T1 el pasado alcanza \ValPasadoPctTOne{}\% frente a \ValPresentePctTOne{}\% de presente (razón pasado/presente = \ValRatioPasPresTOne{}), mientras en T2 el presente domina con \ValPresentePctTTwo{}\% frente a \ValPasadoPctTTwo{}\% de pasado (razón = \ValRatioPasPresTTwo{}). El pronombre impersonal \textit{«uno»} se mantiene elevado en ambas entrevistas: \ValPronUnoTOne{} por mil tokens en T1 (\ValPronUnoAbsTOne{} apariciones) y \ValPronUnoTTwo{} en T2 (\ValPronUnoAbsTTwo{} apariciones).
+
+\input{tablas/tabla_morfologia_pos.tex}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figuras/fig_02_morfologica.pdf}
+  \caption{Dimensión morfológica (M): distribución porcentual de categorías POS y tiempos verbales en T1 (M0) y T2 (M4). Fuente: Elaboración propia a partir de \texttt{resultados/metricas.json}.}
+  \label{fig:morfologica}
+\end{figure}
+
+\textbf{Interpretación con ejemplos.} El desplazamiento del pasado hacia el presente refleja la diferencia temática de las entrevistas: en T1 abundan los relatos retrospectivos de juventud y trabajo (\textit{«arreglaba motores y también hacía mantenimiento de máquinas»}, T1, turno 7), mientras en T2 predominan rutinas vigentes y reflexiones cotidianas (\textit{«salgo al patio y reviso mis plantas»}, T2, turno 1). Sin embargo, el estilo enunciativo que generaliza la experiencia personal mediante el pronombre \textit{«uno»} se mantiene constante: \textit{«en la paz uno ya sabe que puede amanecer despejado»} (T1, turno 1) y \textit{«uno ya sabe cómo es el clima en la paz»} (T2, turno 1).
+
+\section{Dimensión sintáctica (S)}
+\textbf{Técnicas aplicadas.} Se midió la longitud media y mediana de oración en palabras, la proporción de oraciones simples frente a compuestas, la tasa por mil tokens de coordinación (\texttt{cc}, \texttt{conj}) y subordinación (\texttt{mark}, \texttt{advcl}, \texttt{ccomp}, \texttt{acl}, \texttt{csubj}), y los bigramas y trigramas de categorías POS. Se adoptó el criterio explícito de clasificar como compuesta toda oración que incluya al menos dos verbos finitos o una relación clausal dependiente, reconociendo que la segmentación en habla oral depende de la puntuación editorial.
+
+\textbf{Indicadores y resultados.} Según el cuadro~\ref{tab:sintaxis_resumen} y la figura~\ref{fig:sintactica}, la arquitectura oracional es altamente consistente: la longitud media de oración pasa de \ValLongOrTOne{} palabras en T1 a \ValLongOrTTwo{} en T2; las oraciones compuestas predominan con \ValCompPctTOne{}\% en T1 y \ValCompPctTTwo{}\% en T2; la subordinación alcanza \ValSubordTOne{} y \ValSubordTTwo{} por mil tokens, y la coordinación \ValCoordTOne{} y \ValCoordTTwo{} por mil tokens.
+
+\input{tablas/tabla_sintaxis_resumen.tex}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figuras/fig_03_sintactica.pdf}
+  \caption{Dimensión sintáctica (S): secuencias morfosintácticas frecuentes (por mil tokens) y proporción de oraciones simples vs. compuestas. Fuente: Elaboración propia a partir de \texttt{resultados/metricas.json}.}
+  \label{fig:sintactica}
+\end{figure}
+
+\textbf{Interpretación con ejemplos.} El participante construye enunciados articulados mediante subordinadas causales, condicionales y temporales que sostienen explicaciones completas dentro de cada oración: \textit{«si una familia tenía una pena, los vecinos iban a acompañar»} (T1, turno 3) y \textit{«cuando uno ha pasado tantos años escuchando motores y revisando piezas, el oído y las manos se acostumbran»} (T2, turno 9). La estabilidad en las secuencias \texttt{DET+NOUN}, \texttt{VERB+ADP} y \texttt{PRON+VERB} confirma un patrón sintáctico consistente entre ambas colectas.
+
+\section{Dimensión semántica (Se)}
+\label{sec:semantica}
+\textbf{Técnicas aplicadas.} Debido a la extensión moderada del corpus ($\approx 4\,500$ palabras \texttt{HAB:}), entrenar modelos \textit{Word2Vec} \parencite{mikolov2013word2vec} o \textit{FastText} \parencite{bojanowski2017fasttext} desde cero generaría vectores poco estables. En consecuencia, se utilizaron justificadamente los vectores preentrenados de 300 dimensiones incluidos en \texttt{es\_core\_news\_md} sobre los lemas de contenido (\texttt{NOUN}, \texttt{VERB}, \texttt{ADJ}). Se evaluó agrupamiento K-means para $k \in \{3,4,5,6\}$ eligiendo el óptimo mediante coeficiente \textit{silhouette}, se midió la similitud coseno entre centroides semánticos y se implementó el \textbf{control de eco con \texttt{ENT:}} para marcar como \textit{«tema inducido por la pregunta»} todo campo temático con solapamiento $\ge 35\%$ respecto al vocabulario del entrevistador.
+
+\textbf{Indicadores y resultados.} El agrupamiento óptimo arrojó $k = \ValKOptimo$ campos temáticos (\textit{silhouette} = \ValSilhouette{}), con una similitud coseno semántica T1--T2 de \ValSimSem{} y cohesión interna de \ValCohSemTOne{} (T1) y \ValCohSemTTwo{} (T2). La proporción de menciones pertenecientes a campos clasificados como preferencia recurrente no inducida por \texttt{ENT:} es de \ValNoIndTOne{}\% en T1 y \ValNoIndTTwo{}\% en T2 (cuadro~\ref{tab:semantica_campos} y figura~\ref{fig:semantica}).
+
+\input{tablas/tabla_semantica_campos.tex}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.95\textwidth]{figuras/fig_04_semantica.pdf}
+  \caption{Dimensión semántica (Se): proyección PCA 2D de los lemas de contenido (vectores 300d) distinguiendo predominio por colecta y marca de eco léxico \texttt{[ENT]}. Fuente: Elaboración propia a partir de \texttt{resultados/metricas.json}.}
+  \label{fig:semantica}
+\end{figure}
+
+\textbf{Interpretación con ejemplos.} El control de eco demuestra que la aparición de términos como \textit{«médico»}, \textit{«celular»}, \textit{«teleférico»} o \textit{«lluvia»} en T2 responde directamente a preguntas formuladas por el entrevistador y no a una mutación idiolectal. En cambio, las redes semánticas en torno a la vida familiar, la radio, las plantas domésticas y la convivencia serena emergen espontáneamente en ambas entrevistas: \textit{«tomar mi mate con calma, ver el sol entrando por la ventana, cuidar mis plantas»} (T1, turno 18) y \textit{«cuidar algo vivo le mantiene a uno ocupado y tranquilo»} (T2, turno 2).
+
+\section{Dimensión pragmática (P)}
+\textbf{Técnicas aplicadas.} Siguiendo las categorías del análisis del español coloquial \parencite{briz1998espanol}, se aplicaron seis lexicones pragmáticos configurables (\texttt{configuracion.yaml}): expresiones de opinión, marcadores discursivos, certeza y énfasis, atenuación y cortesía, acuerdo, valoración, recomendación y fórmulas de inicio y cierre. Cada tasa por mil tokens se acompañó de concordancias KWIC extraídas automáticamente.
+
+\textbf{Indicadores y resultados.} El cuadro~\ref{tab:pragmatica} y la figura~\ref{fig:pragmatica} muestran una presencia elevada y estable de marcadores discursivos (\ValMarcDiscTOne{} por mil en T1; \ValMarcDiscTTwo{} en T2) y de recursos de atenuación y cortesía (\ValAtenTOne{} en T1; \ValAtenTTwo{} en T2), junto con un incremento de expresiones explícitas de opinión en T2 (de \ValOpinionTOne{} a \ValOpinionTTwo{} por mil tokens).
+
+\input{tablas/tabla_pragmatica.tex}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.95\textwidth]{figuras/fig_05_pragmatica.pdf}
+  \caption{Dimensión pragmática (P): frecuencias relativas por mil tokens HAB de las seis categorías discursivas en T1 (M0) y T2 (M4). Fuente: Elaboración propia a partir de \texttt{resultados/metricas.json}.}
+  \label{fig:pragmatica}
+\end{figure}
+
+\textbf{Interpretación con ejemplos (evidencia KWIC).} El discurso del participante combina valoración mesurada con mitigadores regionales propios del habla paceña: \textit{«claro pues, esas plantas ya son como compañía para mí»} (T2, turno 2); \textit{«no digo que no, pero cada uno anda con sus preocupaciones»} (T1, turno 3); \textit{«yo creo que aprender a arreglar las cosas enseña paciencia»} (T2, turno 9); \textit{«le escucho nomás y le pregunto para qué sirve»} (T1, turno 4). El aumento de fórmulas explícitas de opinión en T2 coincide con preguntas de valoración sobre medicina moderna, tecnología y balance personal.
+
+\section{Dimensión estilística (E)}
+\textbf{Técnicas aplicadas.} Se calcularon la longitud media de palabra (caracteres), la longitud media de turno \texttt{HAB:} (palabras por intervención) y las tasas por mil tokens de muletillas estandarizadas (\textit{eh, este, em, ah}), pausas prolongadas \texttt{(pausa)}, risas \texttt{(risas)}, suspiros \texttt{(suspiro)} y falsos comienzos con guion (\texttt{palabra-}). Conforme al protocolo, \textbf{la puntuación editorial no se utiliza como evidencia estilística}.
+
+\textbf{Indicadores y resultados.} Como sintetiza el cuadro~\ref{tab:estilo} y la figura~\ref{fig:estilistica}, el ritmo léxico y la extensión de turno muestran estabilidad sobresaliente: longitud media de palabra de \ValLongPalTOne{} caracteres en T1 y \ValLongPalTTwo{} en T2, y longitud media de turno de \ValLongTurnoTOne{} y \ValLongTurnoTTwo{} palabras respectivamente. En cambio, las marcas explícitas de planificación oral se incrementan en T2: muletillas de \ValMulTOne{} a \ValMulTTwo{} por mil tokens, pausas largas de \ValPausasTOne{} a \ValPausasTTwo{} y falsos comienzos de \ValFalsosComTOne{} a \ValFalsosComTTwo{}.
+
+\input{tablas/tabla_estilo.tex}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.95\textwidth]{figuras/fig_06_estilistica.pdf}
+  \caption{Dimensión estilística (E): extensión media de intervención HAB ($\pm$ DE) y fenómenos de oralidad por mil tokens. Fuente: Elaboración propia a partir de \texttt{resultados/metricas.json}.}
+  \label{fig:estilistica}
+\end{figure}
+
+\textbf{Interpretación con ejemplos.} El participante mantiene turnos bien desarrollados y balanceados (en torno a cien palabras por respuesta) sin alteración del tamaño medio de palabra. En T2 afloran autorreparaciones y pausas características del habla espontánea reflexiva: \textit{«me recuerda cuando trabaj- trabajaba en el taller»} (T2, turno 9), \textit{«camin- camino más lento y me canso más rápido, claro pues»} (T2, turno 19) y \textit{«escuchar al paciente con calma ya es la mitad del remedio, (pausa) porque una persona mayor necesita entender»} (T2, turno 5).

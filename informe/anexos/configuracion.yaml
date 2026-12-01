@@ -1,0 +1,226 @@
+# Configuración central del proyecto: Perfil idiolectal mediante PLN
+# Única fuente de configuración para notebook, scripts, informe y dashboard.
+
+proyecto:
+  titulo: "Construcción del perfil idiolectal de un entrevistado mediante técnicas de PLN"
+  institucion: "Universidad Mayor de San Andrés (UMSA)"
+  facultad: "Facultad de Ciencias Puras y Naturales"
+  carrera: "Informática"
+  asignatura: "Procesamiento del Lenguaje Natural"
+  ciudad: "La Paz, Bolivia"
+  fecha: "Diciembre de 2026"
+  pregunta_central: "¿Cómo se caracteriza el idiolecto de la persona entrevistada, qué patrones lingüísticos permiten distinguirlo y cuáles de esas características se mantienen o varían entre las dos colectas de entrevistas?"
+
+participante:
+  codigo: "P01_M75_LP"
+  sexo: "Masculino"
+  edad_aprox: 75
+  ciudad_residencia: "La Paz, Bolivia"
+  ocupacion_previa: "Mecánico industrial y de mantenimiento (jubilado)"
+  colectas:
+    T1:
+      etiqueta: "M0"
+      nombre: "Primera entrevista (M0 / T1)"
+      archivo_original: "corpus/P01_M75_LP_M0.txt"
+      archivo_normalizado: "corpus_normalizado/P01_M75_LP_M0.txt"
+      fecha_referencia: "Agosto de 2026"
+      duracion_min_aprox: 18
+      temas_guia:
+        - "Rutina semanal reciente"
+        - "Trayectoria laboral como mecánico"
+        - "Reuniones familiares, comidas y música tradicional"
+        - "Recuerdos y consejos a los jóvenes"
+    T2:
+      etiqueta: "M4"
+      nombre: "Segunda entrevista (M4 / T2)"
+      archivo_original: "corpus/P01_M75_LP_M4.txt"
+      archivo_normalizado: "corpus_normalizado/P01_M75_LP_M4.txt"
+      fecha_referencia: "Diciembre de 2026"
+      duracion_min_aprox: 19
+      temas_guia:
+        - "Rutina en temporada fría y lluvias"
+        - "Controles de salud y radio diaria"
+        - "Cambios del barrio, transporte y tecnología"
+        - "Cuaderno de memorias, reuniones familiares y balance"
+
+reproducibilidad:
+  seed: 42
+  usar_transformers: true
+  modelo_spacy: "es_core_news_md"
+  modelo_beto: "dccuchile/bert-base-spanish-wwm-cased"
+  modelo_mbert: "bert-base-multilingual-cased"
+  bootstrap_iteraciones: 500
+  segmento_bootstrap_tokens: 180
+  ventana_mattr: 100
+
+rutas:
+  corpus_original: "corpus"
+  corpus_normalizado: "corpus_normalizado"
+  audio: "audio"
+  resultados: "resultados"
+  figuras: "resultados/figuras"
+  tablas: "resultados/tablas"
+  cache: "resultados/cache"
+  informe: "informe"
+  dashboard: "dashboard"
+
+reglas_transcripcion:
+  etiquetas_permitidas:
+    - "pausa"
+    - "risas"
+    - "suspiro"
+    - "inaudible"
+  muletillas_estandar:
+    - "eh"
+    - "este"
+    - "em"
+    - "ah"
+  solo_hablante: true
+  conservar_funcionales_defecto: true
+  anonimizacion_mapa:
+    "don ramiro": "caballero"
+    "la señora julia": "la vecina"
+    "a don ernesto, un antiguo compañero": "a un antiguo compañero"
+    "un vecino, don julio,": "un vecino,"
+
+formulas:
+  tf: "f(t, d) / tokens(d)"
+  idf: "ln((1 + N) / (1 + df)) + 1"
+  itf: "ln(T / f)"
+  tfidf: "TF * IDF"
+
+ngramas:
+  top_k: 20
+  min_freq_expresion_caracteristica: 2
+  min_freq_logratio: 2
+  umbral_logratio_cambio: 0.50
+  marcas_funcionales_validas:
+    - "claro pues"
+    - "eso sí"
+    - "no crea"
+    - "por supuesto"
+    - "o sea"
+    - "así que"
+    - "a veces"
+    - "por ejemplo"
+    - "para mí"
+    - "sin apuro"
+    - "con calma"
+    - "yo creo que"
+    - "me parece que"
+    - "gracias a dios"
+    - "no digo que no"
+    - "uno tiene que"
+    - "uno ya sabe"
+
+lexicones_pragmaticos:
+  opinion:
+    - "yo creo que"
+    - "yo creo"
+    - "pienso que"
+    - "me parece que"
+    - "me parece"
+    - "considero que"
+    - "para mí"
+    - "yo diría que"
+    - "la verdad"
+  marcadores_discursivos:
+    - "bueno"
+    - "entonces"
+    - "porque"
+    - "pero"
+    - "además"
+    - "o sea"
+    - "pues"
+    - "aunque"
+    - "así que"
+    - "claro pues"
+  certeza_enfasis:
+    - "claro"
+    - "claro pues"
+    - "por supuesto"
+    - "eso sí"
+    - "siempre"
+    - "nunca"
+    - "seguramente"
+    - "harto"
+    - "hartas"
+    - "muchísimo"
+  atenuacion_cortesia:
+    - "nomás"
+    - "un poco"
+    - "un poquito"
+    - "a veces"
+    - "quizá"
+    - "no crea"
+    - "no digo que no"
+    - "por suerte"
+    - "gracias a dios"
+    - "con calma"
+    - "sin apuro"
+  acuerdo_valoracion_recomendacion:
+    - "me gusta"
+    - "me gustaba"
+    - "lo importante"
+    - "lo principal"
+    - "hay que"
+    - "uno tiene que"
+    - "ojalá"
+    - "aproveche"
+    - "que cuiden"
+    - "les diría"
+  inicio_cierre_opinion:
+    - "bueno"
+    - "claro pues"
+    - "ah"
+    - "por supuesto"
+    - "en parte"
+    - "al principio"
+    - "para mí"
+    - "en fin"
+    - "eso es lo que"
+
+# Límites teóricos / de referencia para normalización Min-Max informativa en dos momentos (T1 y T2)
+limites_normalizacion:
+  mattr_100: [0.50, 0.85]
+  guiraud: [6.0, 22.0]
+  herdan_c: [0.70, 0.95]
+  pct_verbos: [10.0, 28.0]
+  pct_sustantivos: [12.0, 30.0]
+  ratio_pasado_presente: [0.20, 2.50]
+  pronombres_1p_x1000: [15.0, 95.0]
+  long_media_oracion: [6.0, 24.0]
+  pct_oraciones_compuestas: [20.0, 85.0]
+  subordinacion_x1000: [15.0, 90.0]
+  cohesion_semantica_interna: [0.40, 0.95]
+  pct_campos_no_inducidos: [0.0, 100.0]
+  diversidad_semantica_entropia: [0.50, 2.50]
+  marcadores_disc_x1000: [20.0, 120.0]
+  expresiones_opinion_x1000: [1.0, 25.0]
+  atenuacion_cortesia_x1000: [2.0, 35.0]
+  long_media_palabra: [3.8, 5.8]
+  long_media_turno_hab: [40.0, 160.0]
+  muletillas_pausas_x1000: [0.0, 25.0]
+  impersonal_uno_x1000: [1.0, 20.0]
+
+criterio_estabilidad:
+  metodo: "Intervalo de confianza bootstrap 95% de la diferencia (T2 - T1) y variación relativa <= 15%"
+  umbral_relativo_pct: 15.0
+
+dashboard:
+  paleta:
+    grafito: "#14100E"
+    grafito_2: "#221A17"
+    ladrillo: "#B8431F"
+    ladrillo_oscuro: "#7A2A14"
+    mandarina: "#FF8A1F"
+    neon: "#FF9F1C"
+    glow: "#FF6A00"
+    marfil: "#F4E9E1"
+    arena: "#BFA79A"
+  duracion_defensa_min: 14
+  fragmento_audio:
+    colecta: "T1"
+    turno_hab_indice: 13
+    inicio_seg_sugerido: 8.44
+    duracion_seg_sugerido: 36.3

@@ -1,0 +1,1481 @@
+{
+  "archivo_audio": "Recorte.wav",
+  "idioma_detectado": "es",
+  "duracion_seg": 54.56,
+  "modelo": "small",
+  "segmentos": [
+    {
+      "inicio": 0.0,
+      "fin": 1.92,
+      "texto": "Recuerdo mucho los cumpleaños de mi madre.",
+      "palabras": [
+        {
+          "palabra": "Recuerdo",
+          "inicio": 0.0,
+          "fin": 0.42
+        },
+        {
+          "palabra": "mucho",
+          "inicio": 0.42,
+          "fin": 0.72
+        },
+        {
+          "palabra": "los",
+          "inicio": 0.72,
+          "fin": 0.96
+        },
+        {
+          "palabra": "cumpleaños",
+          "inicio": 0.96,
+          "fin": 1.4
+        },
+        {
+          "palabra": "de",
+          "inicio": 1.4,
+          "fin": 1.56
+        },
+        {
+          "palabra": "mi",
+          "inicio": 1.56,
+          "fin": 1.66
+        },
+        {
+          "palabra": "madre.",
+          "inicio": 1.66,
+          "fin": 1.92
+        }
+      ]
+    },
+    {
+      "inicio": 3.96,
+      "fin": 8.32,
+      "texto": "Ella decía que no hacía falta gastar, pero todos queríamos llevarle algo, punto B.",
+      "palabras": [
+        {
+          "palabra": "Ella",
+          "inicio": 3.96,
+          "fin": 4.48
+        },
+        {
+          "palabra": "decía",
+          "inicio": 4.48,
+          "fin": 5.0
+        },
+        {
+          "palabra": "que",
+          "inicio": 5.0,
+          "fin": 5.18
+        },
+        {
+          "palabra": "no",
+          "inicio": 5.18,
+          "fin": 5.3
+        },
+        {
+          "palabra": "hacía",
+          "inicio": 5.3,
+          "fin": 5.44
+        },
+        {
+          "palabra": "falta",
+          "inicio": 5.44,
+          "fin": 5.7
+        },
+        {
+          "palabra": "gastar,",
+          "inicio": 5.7,
+          "fin": 6.18
+        },
+        {
+          "palabra": "pero",
+          "inicio": 6.38,
+          "fin": 6.4
+        },
+        {
+          "palabra": "todos",
+          "inicio": 6.4,
+          "fin": 6.74
+        },
+        {
+          "palabra": "queríamos",
+          "inicio": 6.74,
+          "fin": 7.12
+        },
+        {
+          "palabra": "llevarle",
+          "inicio": 7.12,
+          "fin": 7.56
+        },
+        {
+          "palabra": "algo,",
+          "inicio": 7.56,
+          "fin": 7.82
+        },
+        {
+          "palabra": "punto",
+          "inicio": 7.94,
+          "fin": 8.06
+        },
+        {
+          "palabra": "B.",
+          "inicio": 8.06,
+          "fin": 8.32
+        }
+      ]
+    },
+    {
+      "inicio": 8.44,
+      "fin": 13.08,
+      "texto": "Sí, ya sabes. Uno llevaba fruta, otro una torta pequeña y otro ayudaba con la comida.",
+      "palabras": [
+        {
+          "palabra": "Sí,",
+          "inicio": 8.44,
+          "fin": 8.6
+        },
+        {
+          "palabra": "ya",
+          "inicio": 8.72,
+          "fin": 8.8
+        },
+        {
+          "palabra": "sabes.",
+          "inicio": 8.8,
+          "fin": 9.08
+        },
+        {
+          "palabra": "Uno",
+          "inicio": 9.62,
+          "fin": 9.74
+        },
+        {
+          "palabra": "llevaba",
+          "inicio": 9.74,
+          "fin": 10.02
+        },
+        {
+          "palabra": "fruta,",
+          "inicio": 10.02,
+          "fin": 10.44
+        },
+        {
+          "palabra": "otro",
+          "inicio": 10.86,
+          "fin": 11.1
+        },
+        {
+          "palabra": "una",
+          "inicio": 11.1,
+          "fin": 11.28
+        },
+        {
+          "palabra": "torta",
+          "inicio": 11.28,
+          "fin": 11.56
+        },
+        {
+          "palabra": "pequeña",
+          "inicio": 11.56,
+          "fin": 11.9
+        },
+        {
+          "palabra": "y",
+          "inicio": 11.9,
+          "fin": 12.08
+        },
+        {
+          "palabra": "otro",
+          "inicio": 12.08,
+          "fin": 12.24
+        },
+        {
+          "palabra": "ayudaba",
+          "inicio": 12.24,
+          "fin": 12.54
+        },
+        {
+          "palabra": "con",
+          "inicio": 12.54,
+          "fin": 12.7
+        },
+        {
+          "palabra": "la",
+          "inicio": 12.7,
+          "fin": 12.82
+        },
+        {
+          "palabra": "comida.",
+          "inicio": 12.82,
+          "fin": 13.08
+        }
+      ]
+    },
+    {
+      "inicio": 13.78,
+      "fin": 19.0,
+      "texto": "¡Nan! ¡Nan! ¡Nan! No avisamos entre manos para comprarle un aguayo bonito,",
+      "palabras": [
+        {
+          "palabra": "¡Nan!",
+          "inicio": 13.78,
+          "fin": 14.02
+        },
+        {
+          "palabra": "¡Nan!",
+          "inicio": 14.48,
+          "fin": 14.76
+        },
+        {
+          "palabra": "¡Nan!",
+          "inicio": 15.42,
+          "fin": 15.42
+        },
+        {
+          "palabra": "No",
+          "inicio": 16.52,
+          "fin": 16.58
+        },
+        {
+          "palabra": "avisamos",
+          "inicio": 16.58,
+          "fin": 17.2
+        },
+        {
+          "palabra": "entre",
+          "inicio": 17.2,
+          "fin": 17.46
+        },
+        {
+          "palabra": "manos",
+          "inicio": 17.46,
+          "fin": 17.68
+        },
+        {
+          "palabra": "para",
+          "inicio": 17.68,
+          "fin": 17.92
+        },
+        {
+          "palabra": "comprarle",
+          "inicio": 17.92,
+          "fin": 18.36
+        },
+        {
+          "palabra": "un",
+          "inicio": 18.36,
+          "fin": 18.48
+        },
+        {
+          "palabra": "aguayo",
+          "inicio": 18.48,
+          "fin": 18.68
+        },
+        {
+          "palabra": "bonito,",
+          "inicio": 18.68,
+          "fin": 19.0
+        }
+      ]
+    },
+    {
+      "inicio": 19.44,
+      "fin": 23.18,
+      "texto": "pero hace años pues tampoco es reciente cuando la abrió se emocionó y nos abrazó.",
+      "palabras": [
+        {
+          "palabra": "pero",
+          "inicio": 19.44,
+          "fin": 19.64
+        },
+        {
+          "palabra": "hace",
+          "inicio": 19.64,
+          "fin": 19.8
+        },
+        {
+          "palabra": "años",
+          "inicio": 19.8,
+          "fin": 20.02
+        },
+        {
+          "palabra": "pues",
+          "inicio": 20.02,
+          "fin": 20.2
+        },
+        {
+          "palabra": "tampoco",
+          "inicio": 20.2,
+          "fin": 20.48
+        },
+        {
+          "palabra": "es",
+          "inicio": 20.48,
+          "fin": 20.7
+        },
+        {
+          "palabra": "reciente",
+          "inicio": 20.7,
+          "fin": 21.02
+        },
+        {
+          "palabra": "cuando",
+          "inicio": 21.02,
+          "fin": 21.2
+        },
+        {
+          "palabra": "la",
+          "inicio": 21.2,
+          "fin": 21.42
+        },
+        {
+          "palabra": "abrió",
+          "inicio": 21.42,
+          "fin": 21.54
+        },
+        {
+          "palabra": "se",
+          "inicio": 21.54,
+          "fin": 21.68
+        },
+        {
+          "palabra": "emocionó",
+          "inicio": 21.68,
+          "fin": 22.18
+        },
+        {
+          "palabra": "y",
+          "inicio": 22.18,
+          "fin": 22.6
+        },
+        {
+          "palabra": "nos",
+          "inicio": 22.6,
+          "fin": 22.72
+        },
+        {
+          "palabra": "abrazó.",
+          "inicio": 22.72,
+          "fin": 23.18
+        }
+      ]
+    },
+    {
+      "inicio": 23.62,
+      "fin": 25.78,
+      "texto": "¡Nan! ¡Ni esa imagen la tengo guardada!",
+      "palabras": [
+        {
+          "palabra": "¡Nan!",
+          "inicio": 23.62,
+          "fin": 23.9
+        },
+        {
+          "palabra": "¡Ni",
+          "inicio": 24.38,
+          "fin": 24.52
+        },
+        {
+          "palabra": "esa",
+          "inicio": 24.52,
+          "fin": 24.64
+        },
+        {
+          "palabra": "imagen",
+          "inicio": 24.64,
+          "fin": 24.92
+        },
+        {
+          "palabra": "la",
+          "inicio": 24.92,
+          "fin": 25.12
+        },
+        {
+          "palabra": "tengo",
+          "inicio": 25.12,
+          "fin": 25.34
+        },
+        {
+          "palabra": "guardada!",
+          "inicio": 25.34,
+          "fin": 25.78
+        }
+      ]
+    },
+    {
+      "inicio": 26.28,
+      "fin": 27.24,
+      "texto": "¡Nan! ¡Nan!",
+      "palabras": [
+        {
+          "palabra": "¡Nan!",
+          "inicio": 26.28,
+          "fin": 26.66
+        },
+        {
+          "palabra": "¡Nan!",
+          "inicio": 26.92,
+          "fin": 27.24
+        }
+      ]
+    },
+    {
+      "inicio": 27.24,
+      "fin": 30.6,
+      "texto": "También recuerdo las navidades cuando mis hijos eran pequeños.",
+      "palabras": [
+        {
+          "palabra": "También",
+          "inicio": 27.24,
+          "fin": 28.04
+        },
+        {
+          "palabra": "recuerdo",
+          "inicio": 28.04,
+          "fin": 28.5
+        },
+        {
+          "palabra": "las",
+          "inicio": 28.5,
+          "fin": 28.68
+        },
+        {
+          "palabra": "navidades",
+          "inicio": 28.68,
+          "fin": 29.08
+        },
+        {
+          "palabra": "cuando",
+          "inicio": 29.08,
+          "fin": 29.36
+        },
+        {
+          "palabra": "mis",
+          "inicio": 29.36,
+          "fin": 29.6
+        },
+        {
+          "palabra": "hijos",
+          "inicio": 29.6,
+          "fin": 29.78
+        },
+        {
+          "palabra": "eran",
+          "inicio": 29.78,
+          "fin": 30.04
+        },
+        {
+          "palabra": "pequeños.",
+          "inicio": 30.04,
+          "fin": 30.6
+        }
+      ]
+    },
+    {
+      "inicio": 31.04,
+      "fin": 35.8,
+      "texto": "¡Nan! ¡Nan! Me esperaban despiertos, preguntaban a cada rato cuando íbamos a cenar",
+      "palabras": [
+        {
+          "palabra": "¡Nan!",
+          "inicio": 31.04,
+          "fin": 31.3
+        },
+        {
+          "palabra": "¡Nan!",
+          "inicio": 31.62,
+          "fin": 31.86
+        },
+        {
+          "palabra": "Me",
+          "inicio": 32.38,
+          "fin": 32.54
+        },
+        {
+          "palabra": "esperaban",
+          "inicio": 32.54,
+          "fin": 32.96
+        },
+        {
+          "palabra": "despiertos,",
+          "inicio": 32.96,
+          "fin": 33.54
+        },
+        {
+          "palabra": "preguntaban",
+          "inicio": 33.62,
+          "fin": 34.14
+        },
+        {
+          "palabra": "a",
+          "inicio": 34.14,
+          "fin": 34.26
+        },
+        {
+          "palabra": "cada",
+          "inicio": 34.26,
+          "fin": 34.42
+        },
+        {
+          "palabra": "rato",
+          "inicio": 34.42,
+          "fin": 34.7
+        },
+        {
+          "palabra": "cuando",
+          "inicio": 34.7,
+          "fin": 34.9
+        },
+        {
+          "palabra": "íbamos",
+          "inicio": 34.9,
+          "fin": 35.26
+        },
+        {
+          "palabra": "a",
+          "inicio": 35.26,
+          "fin": 35.42
+        },
+        {
+          "palabra": "cenar",
+          "inicio": 35.42,
+          "fin": 35.8
+        }
+      ]
+    },
+    {
+      "inicio": 35.8,
+      "fin": 38.0,
+      "texto": "y después se quedaban dormidos donde podían.",
+      "palabras": [
+        {
+          "palabra": "y",
+          "inicio": 35.8,
+          "fin": 36.22
+        },
+        {
+          "palabra": "después",
+          "inicio": 36.22,
+          "fin": 36.46
+        },
+        {
+          "palabra": "se",
+          "inicio": 36.46,
+          "fin": 36.62
+        },
+        {
+          "palabra": "quedaban",
+          "inicio": 36.62,
+          "fin": 36.94
+        },
+        {
+          "palabra": "dormidos",
+          "inicio": 36.94,
+          "fin": 37.34
+        },
+        {
+          "palabra": "donde",
+          "inicio": 37.34,
+          "fin": 37.52
+        },
+        {
+          "palabra": "podían.",
+          "inicio": 37.52,
+          "fin": 38.0
+        }
+      ]
+    },
+    {
+      "inicio": 38.4,
+      "fin": 40.66,
+      "texto": "Hasta media noche y tenían que volver de la panaderia.",
+      "palabras": [
+        {
+          "palabra": "Hasta",
+          "inicio": 38.4,
+          "fin": 38.62
+        },
+        {
+          "palabra": "media",
+          "inicio": 38.62,
+          "fin": 38.88
+        },
+        {
+          "palabra": "noche",
+          "inicio": 38.88,
+          "fin": 39.14
+        },
+        {
+          "palabra": "y",
+          "inicio": 39.14,
+          "fin": 39.32
+        },
+        {
+          "palabra": "tenían",
+          "inicio": 39.32,
+          "fin": 39.52
+        },
+        {
+          "palabra": "que",
+          "inicio": 39.52,
+          "fin": 39.68
+        },
+        {
+          "palabra": "volver",
+          "inicio": 39.68,
+          "fin": 39.88
+        },
+        {
+          "palabra": "de",
+          "inicio": 39.88,
+          "fin": 40.1
+        },
+        {
+          "palabra": "la",
+          "inicio": 40.1,
+          "fin": 40.22
+        },
+        {
+          "palabra": "panaderia.",
+          "inicio": 40.22,
+          "fin": 40.66
+        }
+      ]
+    },
+    {
+      "inicio": 40.74,
+      "fin": 44.74,
+      "texto": "Mi esposa y yo los mirábamos y sentíamos que todo el cansancio del año había valido la pena.",
+      "palabras": [
+        {
+          "palabra": "Mi",
+          "inicio": 40.74,
+          "fin": 40.78
+        },
+        {
+          "palabra": "esposa",
+          "inicio": 40.78,
+          "fin": 41.04
+        },
+        {
+          "palabra": "y",
+          "inicio": 41.04,
+          "fin": 41.16
+        },
+        {
+          "palabra": "yo",
+          "inicio": 41.16,
+          "fin": 41.22
+        },
+        {
+          "palabra": "los",
+          "inicio": 41.22,
+          "fin": 41.34
+        },
+        {
+          "palabra": "mirábamos",
+          "inicio": 41.34,
+          "fin": 41.9
+        },
+        {
+          "palabra": "y",
+          "inicio": 41.9,
+          "fin": 42.3
+        },
+        {
+          "palabra": "sentíamos",
+          "inicio": 42.3,
+          "fin": 42.64
+        },
+        {
+          "palabra": "que",
+          "inicio": 42.64,
+          "fin": 42.84
+        },
+        {
+          "palabra": "todo",
+          "inicio": 42.84,
+          "fin": 43.0
+        },
+        {
+          "palabra": "el",
+          "inicio": 43.0,
+          "fin": 43.14
+        },
+        {
+          "palabra": "cansancio",
+          "inicio": 43.14,
+          "fin": 43.58
+        },
+        {
+          "palabra": "del",
+          "inicio": 43.58,
+          "fin": 43.7
+        },
+        {
+          "palabra": "año",
+          "inicio": 43.7,
+          "fin": 43.9
+        },
+        {
+          "palabra": "había",
+          "inicio": 43.9,
+          "fin": 44.08
+        },
+        {
+          "palabra": "valido",
+          "inicio": 44.08,
+          "fin": 44.36
+        },
+        {
+          "palabra": "la",
+          "inicio": 44.36,
+          "fin": 44.5
+        },
+        {
+          "palabra": "pena.",
+          "inicio": 44.5,
+          "fin": 44.74
+        }
+      ]
+    },
+    {
+      "inicio": 45.22,
+      "fin": 52.62,
+      "texto": "¡Nan! ¡Nan! ¡Nan! ¡Nan! ¡Nan! ¡Nan! ¡Nan! ¡Nan!",
+      "palabras": [
+        {
+          "palabra": "¡Nan!",
+          "inicio": 45.22,
+          "fin": 45.5
+        },
+        {
+          "palabra": "¡Nan!",
+          "inicio": 45.82,
+          "fin": 46.0
+        },
+        {
+          "palabra": "¡Nan!",
+          "inicio": 46.1,
+          "fin": 46.3
+        },
+        {
+          "palabra": "¡Nan!",
+          "inicio": 46.3,
+          "fin": 46.5
+        },
+        {
+          "palabra": "¡Nan!",
+          "inicio": 49.82,
+          "fin": 50.3
+        },
+        {
+          "palabra": "¡Nan!",
+          "inicio": 50.48,
+          "fin": 50.68
+        },
+        {
+          "palabra": "¡Nan!",
+          "inicio": 50.68,
+          "fin": 50.92
+        },
+        {
+          "palabra": "¡Nan!",
+          "inicio": 52.14,
+          "fin": 52.62
+        }
+      ]
+    }
+  ],
+  "palabras": [
+    {
+      "palabra": "Recuerdo",
+      "inicio": 0.0,
+      "fin": 0.42
+    },
+    {
+      "palabra": "mucho",
+      "inicio": 0.42,
+      "fin": 0.72
+    },
+    {
+      "palabra": "los",
+      "inicio": 0.72,
+      "fin": 0.96
+    },
+    {
+      "palabra": "cumpleaños",
+      "inicio": 0.96,
+      "fin": 1.4
+    },
+    {
+      "palabra": "de",
+      "inicio": 1.4,
+      "fin": 1.56
+    },
+    {
+      "palabra": "mi",
+      "inicio": 1.56,
+      "fin": 1.66
+    },
+    {
+      "palabra": "madre.",
+      "inicio": 1.66,
+      "fin": 1.92
+    },
+    {
+      "palabra": "Ella",
+      "inicio": 3.96,
+      "fin": 4.48
+    },
+    {
+      "palabra": "decía",
+      "inicio": 4.48,
+      "fin": 5.0
+    },
+    {
+      "palabra": "que",
+      "inicio": 5.0,
+      "fin": 5.18
+    },
+    {
+      "palabra": "no",
+      "inicio": 5.18,
+      "fin": 5.3
+    },
+    {
+      "palabra": "hacía",
+      "inicio": 5.3,
+      "fin": 5.44
+    },
+    {
+      "palabra": "falta",
+      "inicio": 5.44,
+      "fin": 5.7
+    },
+    {
+      "palabra": "gastar,",
+      "inicio": 5.7,
+      "fin": 6.18
+    },
+    {
+      "palabra": "pero",
+      "inicio": 6.38,
+      "fin": 6.4
+    },
+    {
+      "palabra": "todos",
+      "inicio": 6.4,
+      "fin": 6.74
+    },
+    {
+      "palabra": "queríamos",
+      "inicio": 6.74,
+      "fin": 7.12
+    },
+    {
+      "palabra": "llevarle",
+      "inicio": 7.12,
+      "fin": 7.56
+    },
+    {
+      "palabra": "algo,",
+      "inicio": 7.56,
+      "fin": 7.82
+    },
+    {
+      "palabra": "punto",
+      "inicio": 7.94,
+      "fin": 8.06
+    },
+    {
+      "palabra": "B.",
+      "inicio": 8.06,
+      "fin": 8.32
+    },
+    {
+      "palabra": "Sí,",
+      "inicio": 8.44,
+      "fin": 8.6
+    },
+    {
+      "palabra": "ya",
+      "inicio": 8.72,
+      "fin": 8.8
+    },
+    {
+      "palabra": "sabes.",
+      "inicio": 8.8,
+      "fin": 9.08
+    },
+    {
+      "palabra": "Uno",
+      "inicio": 9.62,
+      "fin": 9.74
+    },
+    {
+      "palabra": "llevaba",
+      "inicio": 9.74,
+      "fin": 10.02
+    },
+    {
+      "palabra": "fruta,",
+      "inicio": 10.02,
+      "fin": 10.44
+    },
+    {
+      "palabra": "otro",
+      "inicio": 10.86,
+      "fin": 11.1
+    },
+    {
+      "palabra": "una",
+      "inicio": 11.1,
+      "fin": 11.28
+    },
+    {
+      "palabra": "torta",
+      "inicio": 11.28,
+      "fin": 11.56
+    },
+    {
+      "palabra": "pequeña",
+      "inicio": 11.56,
+      "fin": 11.9
+    },
+    {
+      "palabra": "y",
+      "inicio": 11.9,
+      "fin": 12.08
+    },
+    {
+      "palabra": "otro",
+      "inicio": 12.08,
+      "fin": 12.24
+    },
+    {
+      "palabra": "ayudaba",
+      "inicio": 12.24,
+      "fin": 12.54
+    },
+    {
+      "palabra": "con",
+      "inicio": 12.54,
+      "fin": 12.7
+    },
+    {
+      "palabra": "la",
+      "inicio": 12.7,
+      "fin": 12.82
+    },
+    {
+      "palabra": "comida.",
+      "inicio": 12.82,
+      "fin": 13.08
+    },
+    {
+      "palabra": "¡Nan!",
+      "inicio": 13.78,
+      "fin": 14.02
+    },
+    {
+      "palabra": "¡Nan!",
+      "inicio": 14.48,
+      "fin": 14.76
+    },
+    {
+      "palabra": "¡Nan!",
+      "inicio": 15.42,
+      "fin": 15.42
+    },
+    {
+      "palabra": "No",
+      "inicio": 16.52,
+      "fin": 16.58
+    },
+    {
+      "palabra": "avisamos",
+      "inicio": 16.58,
+      "fin": 17.2
+    },
+    {
+      "palabra": "entre",
+      "inicio": 17.2,
+      "fin": 17.46
+    },
+    {
+      "palabra": "manos",
+      "inicio": 17.46,
+      "fin": 17.68
+    },
+    {
+      "palabra": "para",
+      "inicio": 17.68,
+      "fin": 17.92
+    },
+    {
+      "palabra": "comprarle",
+      "inicio": 17.92,
+      "fin": 18.36
+    },
+    {
+      "palabra": "un",
+      "inicio": 18.36,
+      "fin": 18.48
+    },
+    {
+      "palabra": "aguayo",
+      "inicio": 18.48,
+      "fin": 18.68
+    },
+    {
+      "palabra": "bonito,",
+      "inicio": 18.68,
+      "fin": 19.0
+    },
+    {
+      "palabra": "pero",
+      "inicio": 19.44,
+      "fin": 19.64
+    },
+    {
+      "palabra": "hace",
+      "inicio": 19.64,
+      "fin": 19.8
+    },
+    {
+      "palabra": "años",
+      "inicio": 19.8,
+      "fin": 20.02
+    },
+    {
+      "palabra": "pues",
+      "inicio": 20.02,
+      "fin": 20.2
+    },
+    {
+      "palabra": "tampoco",
+      "inicio": 20.2,
+      "fin": 20.48
+    },
+    {
+      "palabra": "es",
+      "inicio": 20.48,
+      "fin": 20.7
+    },
+    {
+      "palabra": "reciente",
+      "inicio": 20.7,
+      "fin": 21.02
+    },
+    {
+      "palabra": "cuando",
+      "inicio": 21.02,
+      "fin": 21.2
+    },
+    {
+      "palabra": "la",
+      "inicio": 21.2,
+      "fin": 21.42
+    },
+    {
+      "palabra": "abrió",
+      "inicio": 21.42,
+      "fin": 21.54
+    },
+    {
+      "palabra": "se",
+      "inicio": 21.54,
+      "fin": 21.68
+    },
+    {
+      "palabra": "emocionó",
+      "inicio": 21.68,
+      "fin": 22.18
+    },
+    {
+      "palabra": "y",
+      "inicio": 22.18,
+      "fin": 22.6
+    },
+    {
+      "palabra": "nos",
+      "inicio": 22.6,
+      "fin": 22.72
+    },
+    {
+      "palabra": "abrazó.",
+      "inicio": 22.72,
+      "fin": 23.18
+    },
+    {
+      "palabra": "¡Nan!",
+      "inicio": 23.62,
+      "fin": 23.9
+    },
+    {
+      "palabra": "¡Ni",
+      "inicio": 24.38,
+      "fin": 24.52
+    },
+    {
+      "palabra": "esa",
+      "inicio": 24.52,
+      "fin": 24.64
+    },
+    {
+      "palabra": "imagen",
+      "inicio": 24.64,
+      "fin": 24.92
+    },
+    {
+      "palabra": "la",
+      "inicio": 24.92,
+      "fin": 25.12
+    },
+    {
+      "palabra": "tengo",
+      "inicio": 25.12,
+      "fin": 25.34
+    },
+    {
+      "palabra": "guardada!",
+      "inicio": 25.34,
+      "fin": 25.78
+    },
+    {
+      "palabra": "¡Nan!",
+      "inicio": 26.28,
+      "fin": 26.66
+    },
+    {
+      "palabra": "¡Nan!",
+      "inicio": 26.92,
+      "fin": 27.24
+    },
+    {
+      "palabra": "También",
+      "inicio": 27.24,
+      "fin": 28.04
+    },
+    {
+      "palabra": "recuerdo",
+      "inicio": 28.04,
+      "fin": 28.5
+    },
+    {
+      "palabra": "las",
+      "inicio": 28.5,
+      "fin": 28.68
+    },
+    {
+      "palabra": "navidades",
+      "inicio": 28.68,
+      "fin": 29.08
+    },
+    {
+      "palabra": "cuando",
+      "inicio": 29.08,
+      "fin": 29.36
+    },
+    {
+      "palabra": "mis",
+      "inicio": 29.36,
+      "fin": 29.6
+    },
+    {
+      "palabra": "hijos",
+      "inicio": 29.6,
+      "fin": 29.78
+    },
+    {
+      "palabra": "eran",
+      "inicio": 29.78,
+      "fin": 30.04
+    },
+    {
+      "palabra": "pequeños.",
+      "inicio": 30.04,
+      "fin": 30.6
+    },
+    {
+      "palabra": "¡Nan!",
+      "inicio": 31.04,
+      "fin": 31.3
+    },
+    {
+      "palabra": "¡Nan!",
+      "inicio": 31.62,
+      "fin": 31.86
+    },
+    {
+      "palabra": "Me",
+      "inicio": 32.38,
+      "fin": 32.54
+    },
+    {
+      "palabra": "esperaban",
+      "inicio": 32.54,
+      "fin": 32.96
+    },
+    {
+      "palabra": "despiertos,",
+      "inicio": 32.96,
+      "fin": 33.54
+    },
+    {
+      "palabra": "preguntaban",
+      "inicio": 33.62,
+      "fin": 34.14
+    },
+    {
+      "palabra": "a",
+      "inicio": 34.14,
+      "fin": 34.26
+    },
+    {
+      "palabra": "cada",
+      "inicio": 34.26,
+      "fin": 34.42
+    },
+    {
+      "palabra": "rato",
+      "inicio": 34.42,
+      "fin": 34.7
+    },
+    {
+      "palabra": "cuando",
+      "inicio": 34.7,
+      "fin": 34.9
+    },
+    {
+      "palabra": "íbamos",
+      "inicio": 34.9,
+      "fin": 35.26
+    },
+    {
+      "palabra": "a",
+      "inicio": 35.26,
+      "fin": 35.42
+    },
+    {
+      "palabra": "cenar",
+      "inicio": 35.42,
+      "fin": 35.8
+    },
+    {
+      "palabra": "y",
+      "inicio": 35.8,
+      "fin": 36.22
+    },
+    {
+      "palabra": "después",
+      "inicio": 36.22,
+      "fin": 36.46
+    },
+    {
+      "palabra": "se",
+      "inicio": 36.46,
+      "fin": 36.62
+    },
+    {
+      "palabra": "quedaban",
+      "inicio": 36.62,
+      "fin": 36.94
+    },
+    {
+      "palabra": "dormidos",
+      "inicio": 36.94,
+      "fin": 37.34
+    },
+    {
+      "palabra": "donde",
+      "inicio": 37.34,
+      "fin": 37.52
+    },
+    {
+      "palabra": "podían.",
+      "inicio": 37.52,
+      "fin": 38.0
+    },
+    {
+      "palabra": "Hasta",
+      "inicio": 38.4,
+      "fin": 38.62
+    },
+    {
+      "palabra": "media",
+      "inicio": 38.62,
+      "fin": 38.88
+    },
+    {
+      "palabra": "noche",
+      "inicio": 38.88,
+      "fin": 39.14
+    },
+    {
+      "palabra": "y",
+      "inicio": 39.14,
+      "fin": 39.32
+    },
+    {
+      "palabra": "tenían",
+      "inicio": 39.32,
+      "fin": 39.52
+    },
+    {
+      "palabra": "que",
+      "inicio": 39.52,
+      "fin": 39.68
+    },
+    {
+      "palabra": "volver",
+      "inicio": 39.68,
+      "fin": 39.88
+    },
+    {
+      "palabra": "de",
+      "inicio": 39.88,
+      "fin": 40.1
+    },
+    {
+      "palabra": "la",
+      "inicio": 40.1,
+      "fin": 40.22
+    },
+    {
+      "palabra": "panaderia.",
+      "inicio": 40.22,
+      "fin": 40.66
+    },
+    {
+      "palabra": "Mi",
+      "inicio": 40.74,
+      "fin": 40.78
+    },
+    {
+      "palabra": "esposa",
+      "inicio": 40.78,
+      "fin": 41.04
+    },
+    {
+      "palabra": "y",
+      "inicio": 41.04,
+      "fin": 41.16
+    },
+    {
+      "palabra": "yo",
+      "inicio": 41.16,
+      "fin": 41.22
+    },
+    {
+      "palabra": "los",
+      "inicio": 41.22,
+      "fin": 41.34
+    },
+    {
+      "palabra": "mirábamos",
+      "inicio": 41.34,
+      "fin": 41.9
+    },
+    {
+      "palabra": "y",
+      "inicio": 41.9,
+      "fin": 42.3
+    },
+    {
+      "palabra": "sentíamos",
+      "inicio": 42.3,
+      "fin": 42.64
+    },
+    {
+      "palabra": "que",
+      "inicio": 42.64,
+      "fin": 42.84
+    },
+    {
+      "palabra": "todo",
+      "inicio": 42.84,
+      "fin": 43.0
+    },
+    {
+      "palabra": "el",
+      "inicio": 43.0,
+      "fin": 43.14
+    },
+    {
+      "palabra": "cansancio",
+      "inicio": 43.14,
+      "fin": 43.58
+    },
+    {
+      "palabra": "del",
+      "inicio": 43.58,
+      "fin": 43.7
+    },
+    {
+      "palabra": "año",
+      "inicio": 43.7,
+      "fin": 43.9
+    },
+    {
+      "palabra": "había",
+      "inicio": 43.9,
+      "fin": 44.08
+    },
+    {
+      "palabra": "valido",
+      "inicio": 44.08,
+      "fin": 44.36
+    },
+    {
+      "palabra": "la",
+      "inicio": 44.36,
+      "fin": 44.5
+    },
+    {
+      "palabra": "pena.",
+      "inicio": 44.5,
+      "fin": 44.74
+    },
+    {
+      "palabra": "¡Nan!",
+      "inicio": 45.22,
+      "fin": 45.5
+    },
+    {
+      "palabra": "¡Nan!",
+      "inicio": 45.82,
+      "fin": 46.0
+    },
+    {
+      "palabra": "¡Nan!",
+      "inicio": 46.1,
+      "fin": 46.3
+    },
+    {
+      "palabra": "¡Nan!",
+      "inicio": 46.3,
+      "fin": 46.5
+    },
+    {
+      "palabra": "¡Nan!",
+      "inicio": 49.82,
+      "fin": 50.3
+    },
+    {
+      "palabra": "¡Nan!",
+      "inicio": 50.48,
+      "fin": 50.68
+    },
+    {
+      "palabra": "¡Nan!",
+      "inicio": 50.68,
+      "fin": 50.92
+    },
+    {
+      "palabra": "¡Nan!",
+      "inicio": 52.14,
+      "fin": 52.62
+    }
+  ]
+}

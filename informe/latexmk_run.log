@@ -1,0 +1,311 @@
+Rc files read (in order):
+  NONE
+Latexmk: This is Latexmk, John Collins, 9 March 2026. Version 4.88.
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  main.tex
+Category 'changed_user':
+  main.tex
+
+------------
+Run number 1 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -halt-on-error -recorder  "main.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/base\report.cls
+Document Class: report 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/es\bab
+el-spanish.tex)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/babel-spanish\spanish
+.ldf))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.sty
+
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+) (C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.def
+)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.cfg
+))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg
+))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/setspace\setspace.sty
+) (C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/lm\lmodern.sty)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.s
+ty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-p
+dftex.def)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.c
+fg))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cf
+g)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.d
+ef)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.lt
+x))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/graphics\dvipsnam.def
+)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.sty
+)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty
+)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+) (C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
+) (C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/siunitx\siunitx.sty
+
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/translations\translat
+ions.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcm
+ds.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr
+.sty)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+)))
+Include code introduced on 2026-09-12
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty)))
+
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics
+.cfg)))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty)
+
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.sty
+))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/caption\subcaption.st
+y)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.sty
+
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatch.sty
+)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty)
+
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cfg
+))
+==> First Aid for listings.sty no longer applied!
+    Expected:
+        2024/09/23 1.10c (Carsten Heinz)
+    but found:
+        2025/11/14 1.11b (Carsten Heinz)
+    so I'm assuming it got fixed.
+
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.s
+ty)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefi
+nekeys.sty)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape
+.sty)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gett
+itlestring.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.s
+ty)))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc
+.sty)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+) (C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintca
+lc.sty)))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunf
+ilecheck.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniqu
+ecounter.sty)))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/logreq\logreq.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/logreq\logreq.def))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-dm.def)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/biblatex-apa\apa.dbx)
+
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-compat.d
+ef)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.def
+)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/biblatex-apa\apa.bbx
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/bbx\standard
+.bbx))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/biblatex-apa\apa.cbx)
+
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.cfg
+) (C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-p
+dftex.def))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-case-exp
+l3.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xpa
+rse.sty))) (tablas/valores_metricas.tex)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd)
+(main.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg)
+
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.
+mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf
+-base.sty
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys
+.cfg))
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/translations/dicts\tr
+anslations-basic-dictionary-spanish.trsl) (main.out) (main.out)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/biblatex-apa\spanish-
+apa.lbx
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/lbx\spanish.
+lbx)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/lbx\spanish.
+lbx)) (main.bbl)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd)
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd)
+[1{C:/Users/Desktop/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/
+Desktop/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc}]
+(capitulos/00_resumen.tex [1] [2]) (main.toc
+Overfull \hbox (2.09834pt too wide) detected at line 15
+\T1/lmr/bx/n/10.95 III. 
+
+Overfull \hbox (1.36816pt too wide) detected at line 22
+\T1/lmr/bx/n/10.95 IV. 
+
+Overfull \hbox (1.36816pt too wide) detected at line 33
+\T1/lmr/bx/n/10.95 VI. 
+[3]) [4] (main.lof) [5{C:/Users/Desktop/AppData/Local/Programs/MiKTeX/fonts/enc
+/dvips/lm/lm-mathit.enc}{C:/Users/Desktop/AppData/Local/Programs/MiKTeX/fonts/e
+nc/dvips/lm/lm-rm.enc}{C:/Users/Desktop/AppData/Local/Programs/MiKTeX/fonts/enc
+/dvips/lm/lm-mathsy.enc}] (main.lot) [6] (capitulos/01_introduccion.tex
+Cap\'{\i }tulo I.
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
+been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.19 
+      [1]) (capitulos/02_preparacion_corpus.tex [2]
+Cap\'{\i }tulo II.
+(tablas/tabla_estadisticas_corpus.tex) [3]) (capitulos/03_dimensiones.tex
+[4] [5]
+Cap\'{\i }tulo III.
+(tablas/tabla_riqueza_lexica.tex) (tablas/tabla_keyness_referencia.tex)
+[6] [7 <./figuras/fig_01_lexica.pdf>] (tablas/tabla_morfologia_pos.tex)
+[8] (tablas/tabla_sintaxis_resumen.tex) [9 <./figuras/fig_02_morfologica.pdf>]
+(tablas/tabla_semantica_campos.tex) [10 <./figuras/fig_03_sintactica.pdf>]
+(tablas/tabla_pragmatica.tex) [11 <./figuras/fig_04_semantica.pdf>]
+(tablas/tabla_estilo.tex)) (capitulos/04_ngramas.tex [12 <./figuras/fig_05_prag
+matica.pdf>] [13 <./figuras/fig_06_estilistica.pdf>] [14]
+Cap\'{\i }tulo IV.
+(tablas/tabla_top_bigramas.tex) (tablas/tabla_top_trigramas.tex)
+(tablas/tabla_expresiones_caracteristicas.tex) [15] [16] [17 <./figuras/fig_07_
+ngramas.pdf>]) (capitulos/05_perfil_idiolectal.tex [18 <./figuras/fig_10_sankey
+_ngramas.pdf>]
+Cap\'{\i }tulo V.
+(tablas/tabla_matriz_caracteristicas.tex
+(C:\Users\Desktop\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd))
+[19{C:/Users/Desktop/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.en
+c}{C:/Users/Desktop/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathex.
+enc}] [20 <./figuras/fig_08_perfil_radar_estabilidad.pdf>])
+(capitulos/06_comparativo_conclusiones.tex [21]
+Cap\'{\i }tulo VI.
+(tablas/tabla_similitud_transformers.tex) [22 <./figuras/fig_09_transformers.pd
+f>] [23] [24]) [25] [26] (capitulos/07_anexos.tex
+Ap\'{e}ndice A.
+(anexos/P01_M75_LP_M0.txt [27] [28] [29]) [30] (anexos/P01_M75_LP_M4.txt
+[31] [32] [33]) [34]
+Ap\'{e}ndice B.
+(anexos/configuracion.yaml [35] [36]) [37]
+Ap\'{e}ndice C.
+
+Underfull \hbox (badness 7667) in paragraph at lines 19--20
+[]$\T1/lmtt/m/n/10.95 resultados / corpus _ procesado _ T1 . csv$ \T1/lmr/m/n/1
+0.95 (+20) y $\T1/lmtt/m/n/10.95 resultados / corpus _ procesado _ T2 . csv$
+
+Underfull \hbox (badness 5050) in paragraph at lines 22--23
+[]$\T1/lmtt/m/n/10.95 resultados / keyness _ vs _ espanol _ general . csv$ \T1/
+lmr/m/n/10.95 (+20) y $\T1/lmtt/m/n/10.95 resultados / keyness _ T1 _ vs _ T2 .
+
+[38]
+Ap\'{e}ndice D.
+[39]
+Ap\'{e}ndice E.
+) [40] (main.aux) )
+(see the transcript file for additional information)<C:/Users/Desktop/AppData/L
+ocal/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Users/Desktop/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Users/Desktop/AppDa
+ta/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx9.pfb><C:/Users/Desktop/AppD
+ata/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbxi10.pfb><C:/Users/Desktop/A
+ppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmcsc10.pfb><C:/Users/Deskto
+p/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Users/Desk
+top/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Users/De
+sktop/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi7.pfb><C:/Users/D
+esktop/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/
+Desktop/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users
+/Desktop/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/User
+s/Desktop/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr7.pfb><C:/User
+s/Desktop/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/User
+s/Desktop/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr9.pfb><C:/User
+s/Desktop/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Us
+ers/Desktop/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmri9.pfb><C:/U
+sers/Desktop/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:
+/Users/Desktop/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtk10.pfb><
+C:/Users/Desktop/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pfb
+><C:/Users/Desktop/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt12.p
+fb><C:/Users/Desktop/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt9.
+pfb>
+Output written on main.pdf (47 pages, 1037250 bytes).
+Transcript written on main.log.
+Latexmk: Getting log file 'main.log'
+Latexmk: Examining 'main.fls'
+Latexmk: Examining 'main.log'
+Latexmk: Found input bbl file 'main.bbl'
+Latexmk: Log file says output to 'main.pdf'
+Latexmk: Using biber to make bibliography file(s).
+Latexmk: Bibliography file(s) from .bcf file:
+  bib/referencias.bib
+Sources for biber
+  bib/referencias.bib
+  main.bcf
+Latexmk: All targets (main.pdf) are up-to-date
+

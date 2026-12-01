@@ -1,0 +1,67 @@
+\chapter{Análisis comparativo y conclusiones}
+
+\section{Comparación T1--T2 y validación con Transformers}
+La comparación longitudinal entre \texttt{M0} (\texttt{T1}) y \texttt{M4} (\texttt{T2}) se evaluó bajo dos paradigmas complementarios: los 20 indicadores lingüísticos interpretables y los embeddings contextuales extraídos de dos modelos Transformer preentrenados sin entrenamiento desde cero —BETO \parencite{canete2020beto} y BERT multilingüe \parencite{devlin2019bert}— mediante \textit{mean pooling} sobre ventanas de hasta 512 tokens por turno \texttt{HAB:}. Para calibrar qué magnitud de similitud coseno constituye la variación interna esperable del mismo hablante, se calculó una \textbf{línea base \textit{split-half}} dividiendo cada entrevista en turnos pares e impares.
+
+\input{tablas/tabla_similitud_transformers.tex}
+
+Como recoge el cuadro~\ref{tab:similitud_transformers} y visualiza la figura~\ref{fig:transformers}, la similitud coseno longitudinal sobre los rasgos tradicionales alcanza \ValCosTrad{}, valor muy próximo a la línea base \textit{split-half} (\ValCosSplitTrad{}). De manera convergente, BETO arroja una similitud T1--T2 de \ValCosBETO{} (línea base = \ValCosSplitBETO{}) y mBERT alcanza \ValCosMBERT{} (línea base = \ValCosSplitMBERT{}). En la proyección PCA de los embeddings por turno, las intervenciones de T1 y T2 se superponen ampliamente en el espacio semántico-contextual, evidenciando continuidad discursiva por encima del cambio de tema. Conviene reiterar que los embeddings contextuales actúan como evidencia convergente complementaria y no reemplazan el análisis transparente de las seis dimensiones.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figuras/fig_09_transformers.pdf}
+  \caption{Comparación longitudinal con Transformers: similitud coseno T1--T2 frente a la línea base \textit{split-half} (izquierda) y proyección PCA de turnos HAB codificados con BETO (derecha). Fuente: Elaboración propia a partir de \protect\path{resultados/metricas.json}.}
+  \label{fig:transformers}
+\end{figure}
+
+\section{Características estables}
+Aplicando el criterio explícito de estabilidad ($|\Delta\%| \le 15\%$ o inclusión del cero dentro del intervalo bootstrap al 95\% de la diferencia), \textbf{\ValEstablesN{} de los \ValTotalInd{} indicadores} resultan estables entre T1 y T2:
+\begin{itemize}
+  \item \textbf{Léxicos:} MATTR-100 (\ValMattrTOne{} vs. \ValMattrTTwo{}), índice de Guiraud (\ValGuiraudTOne{} vs. \ValGuiraudTTwo{}) y Herdan~$C$ (\ValHerdanTOne{} vs. \ValHerdanTTwo{}), confirmados al igualar longitudes y al filtrar palabras funcionales.
+  \item \textbf{Morfológicos y sintácticos nucleares:} pronombres de primera persona, uso del impersonal \textit{«uno»} (\ValPronUnoTOne{} vs. \ValPronUnoTTwo{} por mil), porcentaje de oraciones compuestas (\ValCompPctTOne{}\% vs. \ValCompPctTTwo{}\%) y tasa de subordinación (\ValSubordTOne{} vs. \ValSubordTTwo{} por mil).
+  \item \textbf{Semánticos, pragmáticos y estilísticos de base:} cohesión semántica interna (\ValCohSemTOne{} vs. \ValCohSemTTwo{}), entropía de campos temáticos, marcadores discursivos (\ValMarcDiscTOne{} vs. \ValMarcDiscTTwo{}), longitud media de palabra (\ValLongPalTOne{} vs. \ValLongPalTTwo{}) y extensión media de turno (\ValLongTurnoTOne{} vs. \ValLongTurnoTTwo{} palabras).
+  \item \textbf{Fraseológicos:} las \ValNExprCaract{} expresiones características compartidas (\textit{«a veces»}, \textit{«me gusta»}, \textit{«ya no»}, \textit{«la familia»}, \textit{«mis hijos»}, \textit{«gracias a dios»}, \textit{«claro pues»}).
+\end{itemize}
+
+\section{Características variables}
+Los \ValVariablesN{} indicadores clasificados como variables entre colectas se concentran en ejes claramente vinculables al contexto comunicativo de cada entrevista:
+\begin{itemize}
+  \item \textbf{Anclaje temporal y balance verbal/nominal:} la razón pasado/presente desciende de \ValRatioPasPresTOne{} en T1 a \ValRatioPasPresTTwo{} en T2, acompañada de un leve descenso de verbos (\ValPosVerbTOne{}\% a \ValPosVerbTTwo{}\%) y un aumento de sustantivos (\ValPosNounTOne{}\% a \ValPosNounTTwo{}\%) al pasar de relatos biográficos (T1) a descripciones actuales del entorno (T2).
+  \item \textbf{Longitud media de oración:} aumenta de \ValLongOrTOne{} a \ValLongOrTTwo{} palabras por oración en T2, reflejando cláusulas explicativas más extensas sin alterar la proporción dominante de oraciones compuestas.
+  \item \textbf{Posicionamiento y atenuación pragmática:} crecen las expresiones explícitas de opinión (de \ValOpinionTOne{} a \ValOpinionTTwo{} por mil) y los recursos de atenuación y cortesía (de \ValAtenTOne{} a \ValAtenTTwo{} por mil) ante preguntas de valoración sobre medicina, tecnología y barrio.
+  \item \textbf{Marcas explícitas de oralidad:} la tasa combinada de muletillas, pausas prolongadas y falsos comienzos se eleva en T2 (muletillas de \ValMulTOne{} a \ValMulTTwo{} por mil; pausas de \ValPausasTOne{} a \ValPausasTTwo{}), reflejando un registro conversacional más marcado en la segunda toma.
+  \item \textbf{Vocabulario temático específico:} rotación de términos de contenido inducidos por los guiones de entrevista (\textit{«taller»}, \textit{«fiestas»}, \textit{«cumpleaños»} en T1 frente a \textit{«lluvia»}, \textit{«teleférico»}, \textit{«celular»}, \textit{«cuaderno»} en T2).
+\end{itemize}
+
+\section{Interpretación}
+Para cerrar el análisis longitudinal se responden de manera directa las cinco preguntas de interpretación (Actividad 6.4) y la pregunta central del estudio:
+
+\begin{enumerate}
+  \item \textbf{¿Se mantiene una identidad lingüística reconocible entre T1 y T2?} Sí. La estabilidad de \ValEstablesN{}/\ValTotalInd{} indicadores, la correlación de rangos en unigramas ($\rho = \ValSpearmanUni$) y la proximidad entre la similitud coseno longitudinal (\ValCosTrad{} en rasgos; \ValCosBETO{} en BETO) y las líneas base \textit{split-half} sugieren una fuerte continuidad del perfil lingüístico.
+  \item \textbf{¿Qué dimensiones resultan más estables y cuáles más sensibles al contexto?} Las dimensiones léxica (diversidad), sintáctica y de ritmo de intervención son las más estables; en cambio, la distribución temporal (dimensión morfológica), las fórmulas explícitas de opinión (pragmática) y la densidad de marcas orales (estilística) muestran mayor sensibilidad a la situación comunicativa.
+  \item \textbf{¿Cómo influyen los temas de cada entrevista en las diferencias medidas?} El control de eco con \texttt{ENT:} evidencia que una fracción sustancial de la rotación léxica proviene directamente de las preguntas planteadas, por lo que no debe interpretarse como cambio del idiolecto.
+  \item \textbf{¿Aportan información concordante los Transformers frente a los rasgos tradicionales?} Sí. BETO y mBERT corroboran cuantitativamente la alta proximidad entre T1 y T2, validando la consistencia global detectada por las seis dimensiones sin reemplazar su interpretabilidad lingüística.
+  \item \textbf{¿Qué cautelas exigen estos resultados?} Dos entrevistas de un solo hablante permiten describir estabilidad y variación observables en ese corpus específico, pero no autorizan extrapolaciones sobre trayectorias a largo plazo ni diagnósticos psicológicos o cognitivos.
+\end{enumerate}
+
+\textbf{Respuesta directa a la pregunta central.} En este corpus, el idiolecto de \texttt{\ValCodigoParticipante} se caracteriza por una diversidad léxica consistente, sintaxis compuesta regular, uso característico del impersonal \textit{«uno»} y fórmulas paceñas de cortesía y valoración (\textit{«claro pues»}, \textit{«nomás»}, \textit{«gracias a dios»}, \textit{«me gusta»}). Entre T1 y T2 se conserva el núcleo estructural y fraseológico (\ValEstablesN{}/\ValTotalInd{} indicadores estables; similitud coseno = \ValCosTrad{} en rasgos y \ValCosBETO{} en BETO), mientras las variaciones se explican por el anclaje temporal de los temas, la elicitación de opiniones y la densidad de marcas orales.
+
+\section{Limitaciones}
+El alcance del estudio está acotado por siete limitaciones metodológicas explícitas:
+\begin{enumerate}
+  \item \textbf{Participante único:} el diseño de caso individual impide generalizar los hallazgos a una población más amplia.
+  \item \textbf{Dos momentos de observación:} contar solo con \texttt{M0} y \texttt{M4} permite una comparación bifásica, pero no habilita inferir tendencias longitudinales de largo plazo.
+  \item \textbf{Sensibilidad a la extensión:} aunque la diferencia entre colectas es reducida (\ValDifExtPct{}\%), se aplicaron frecuencias por mil tokens y controles a longitud igualada para mitigar cualquier sesgo residual.
+  \item \textbf{Cautela con el TTR:} dado que el TTR decrece sistemáticamente con la longitud, su lectura se subordinó a MATTR-100, Guiraud y Herdan~$C$.
+  \item \textbf{Variación temática entre entrevistas:} los guiones de T1 y T2 introducen vocabulario distinto; el control de eco con \texttt{ENT:} mitiga, pero no elimina por completo, la interacción tema--hablante.
+  \item \textbf{Dependencia de la transcripción:} la segmentación oracional mediante puntos es una convención editorial y la puntuación no se emplea como evidencia estilística; asimismo, el etiquetado automático de \texttt{spaCy} puede presentar errores menores en regionalismos orales.
+  \item \textbf{Ausencia de corpus de contraste local:} al no contar con entrevistas de otros adultos mayores paceños, la distintividad léxica (\textit{keyness}) se midió frente al español general (\texttt{wordfreq}) y debe interpretarse en ese marco.
+\end{enumerate}
+
+\section{Conclusiones}
+\begin{enumerate}
+  \item La combinación de seis dimensiones lingüísticas interpretables, análisis de n-gramas acotados por turno/oración y control de eco con \texttt{ENT:} ofrece una metodología reproducible y rigurosa para construir perfiles idiolectales en español.
+  \item Conservar las palabras funcionales en el flujo principal y complementarlas con una vista filtrada permitió capturar simultáneamente la arquitectura gramatical y el vocabulario cultural del participante \texttt{\ValCodigoParticipante}.
+  \item El perfil $I_p(t)$ de \texttt{\ValCodigoParticipante} demostró alta estabilidad estructural entre \texttt{T1} y \texttt{T2} (\ValEstablesN{}/\ValTotalInd{} indicadores estables), respaldada de forma convergente por rasgos tradicionales (coseno = \ValCosTrad{}) y modelos Transformer (BETO = \ValCosBETO{}, mBERT = \ValCosMBERT{}).
+
+\end{enumerate}
